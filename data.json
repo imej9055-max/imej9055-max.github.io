@@ -1,0 +1,468 @@
+[
+  {
+    "num": 1,
+    "cat": "beauty",
+    "store": "미라클뮤즈",
+    "name": "아하바하 메디크림 35g",
+    "point": "볼·입가 당김이 심한 날, 얼굴 전용 고농축 크림 (10g당 8,257원)",
+    "price": 28900,
+    "was": 149800,
+    "tags": "보습 크림 건조 얼굴 메디크림 겨울",
+    "icon": "jar",
+    "links": [
+      {
+        "label": "쿠팡",
+        "url": "https://link.coupang.com/a/i7wPNEZ9fU",
+        "affiliate": true
+      },
+      {
+        "label": "네이버",
+        "url": "https://naver.me/xrzp4R3k",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 2,
+    "cat": "beauty",
+    "store": "잇퓨 it:fu",
+    "name": "순율 크림 50ml (결크림)",
+    "point": "좁쌀·요철 자리에 바르는 결 보정 크림, 한 통 50ml",
+    "price": 24900,
+    "tags": "좁쌀 요철 결크림 나이아신아마이드 보습",
+    "icon": "tube",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/GbyUW35C",
+        "affiliate": true
+      }
+    ],
+    "post": {
+      "label": "결크림 후기 읽기",
+      "url": "https://blog.naver.com/eunjidoll_/224492642820"
+    }
+  },
+  {
+    "num": 3,
+    "cat": "beauty",
+    "store": "숙성",
+    "name": "안동 오곡 발효 진정 장벽 크림 55ml",
+    "point": "발효 진정 라인의 장벽 크림, 건조한 밤 마무리로",
+    "price": 29600,
+    "tags": "발효 진정 장벽 크림 건조",
+    "icon": "jar",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/FuNuxcPA",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 4,
+    "cat": "beauty",
+    "store": "숙성",
+    "name": "안동 오곡 발효 진정 윤기 세럼 33ml",
+    "point": "같은 라인의 윤기 세럼, 크림 바로 앞 단계",
+    "price": 24000,
+    "tags": "세럼 윤기 발효 진정",
+    "icon": "dropper",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/F1aZ8COm",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 5,
+    "cat": "beauty",
+    "store": "맥스클리닉",
+    "name": "멜라토닌샷 글로우 물광 버블팩 80ml",
+    "point": "세안 후 5분, 물광 올리는 버블팩 한 번",
+    "price": 34000,
+    "tags": "버블팩 물광 마스크 팩",
+    "icon": "mask",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/FvTq8xGX",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 6,
+    "cat": "beauty",
+    "store": "모두봄",
+    "name": "올데이 헤어틴트 (새치 커버 스틱)",
+    "point": "흰머리 뿌리만 살짝, 마스카라처럼 쓱",
+    "price": 16900,
+    "tags": "새치 흰머리 헤어틴트 커버 뿌리",
+    "icon": "stick",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/GGG4KzwO",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 7,
+    "cat": "beauty",
+    "store": "오프온 offon",
+    "name": "약산성 비건 샴푸 (맥주효모)",
+    "point": "두피 가려움·냄새 고민 쪽, 약산성 데일리 샴푸",
+    "price": 24800,
+    "tags": "샴푸 두피 탈모 비건 맥주효모",
+    "icon": "bottle",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/FvTq8xGB",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 8,
+    "cat": "beauty",
+    "store": "우디브 woodiv",
+    "name": "식물성 두피 샴푸 500ml",
+    "point": "각질·정수리 냄새 쪽, 500ml 대용량",
+    "price": 23600,
+    "tags": "샴푸 두피 각질 냄새 대용량",
+    "icon": "bottle",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/xPYN4VWn",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 9,
+    "cat": "beauty",
+    "store": "밀본",
+    "name": "올디브보떼 셀프염모제",
+    "point": "뿌리 염색만 셀프로, 4,930원 한 통",
+    "price": 4930,
+    "tags": "염색 새치 커버 셀프 염모제",
+    "icon": "tube",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/5B0xNUj0",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 10,
+    "cat": "living",
+    "store": "에어메이드 AIRMADE",
+    "name": "가열 살균 가습기 아쿠아마린 9002 (AMH-9002)",
+    "point": "한국소비자원 비교시험과 같은 모델, 열풍 건조 세척",
+    "price": 169000,
+    "was": 279000,
+    "tags": "가습기 가열 살균 아기 신생아 9002",
+    "icon": "steam",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/FbVTuRI6",
+        "affiliate": true
+      }
+    ],
+    "post": {
+      "label": "가습기 사기 전 확인할 5가지",
+      "url": "https://eunjidoll.tistory.com/80"
+    }
+  },
+  {
+    "num": 11,
+    "cat": "living",
+    "store": "쿠쿠 COCUK",
+    "name": "스팀100 급속가열 스테인리스 3.8L (CH-MS301FW)",
+    "point": "스팀 100℃, 스테인리스 3.8L 대용량 가열식",
+    "price": 210000,
+    "was": 299000,
+    "tags": "가습기 가열 스팀 스테인리스 쿠쿠",
+    "icon": "steam",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/GDQlbcS6",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 12,
+    "cat": "living",
+    "store": "듀플렉스",
+    "name": "무드등 초음파 가습기 3.5L (DP-G50UH)",
+    "point": "원룸·서재용 3.5L, 무드등 겸용 통세척",
+    "price": 23800,
+    "was": 36900,
+    "tags": "가습기 초음파 원룸 무드등 사무실",
+    "icon": "mist",
+    "links": [
+      {
+        "label": "네이버",
+        "url": "https://naver.me/IFEyKjU7",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 13,
+    "cat": "living",
+    "store": "신일 SHINIL",
+    "name": "초음파 가습기 4L (SUH-CLR4L)",
+    "point": "4L 넉넉한 통, 4만 원대 초음파 가습기",
+    "price": 41750,
+    "tags": "가습기 초음파 4L 신일",
+    "icon": "mist",
+    "links": [
+      {
+        "label": "쿠팡",
+        "url": "https://link.coupang.com/a/i7aDGdN9hI",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 14,
+    "cat": "fashion",
+    "store": "쎄무아듀 CEST",
+    "name": "Cest_ 레이스 플라워 벨벳 긴팔 티",
+    "point": "화이트 레이스 벨벳, 겨울 안감처럼 부드럽게",
+    "price": 57624,
+    "was": 98000,
+    "tags": "벨벳 레이스 화이트 긴팔 티셔츠",
+    "image": "images/14.jpg",
+    "links": [
+      {
+        "label": "W컨셉",
+        "url": "https://www.wconcept.co.kr/Product/308853794"
+      }
+    ]
+  },
+  {
+    "num": 15,
+    "cat": "fashion",
+    "store": "쎄무아듀 CEST",
+    "name": "Cest_ 레이스 퍼프 슬리브 블라우스",
+    "point": "퍼프 소매로 어깨선이 부드럽게 떨어지는 블라우스",
+    "price": 76032,
+    "was": 108000,
+    "tags": "블라우스 퍼프 레이스 화이트",
+    "image": "images/15.jpg",
+    "links": [
+      {
+        "label": "W컨셉",
+        "url": "https://www.wconcept.co.kr/Product/308854275"
+      }
+    ]
+  },
+  {
+    "num": 16,
+    "cat": "fashion",
+    "store": "쎄무아듀 CEST",
+    "name": "Cest_ 폴카도트 레이스 레이어드 스커트",
+    "point": "폴카도트 레이스가 층처럼 겹치는 롱 스커트",
+    "price": 83776,
+    "was": 136000,
+    "tags": "스커트 레이스 폴카도트 롱",
+    "image": "images/16.jpg",
+    "links": [
+      {
+        "label": "W컨셉",
+        "url": "https://www.wconcept.co.kr/Product/308852320"
+      }
+    ]
+  },
+  {
+    "num": 17,
+    "cat": "fashion",
+    "store": "쎄무아듀 CEST",
+    "name": "Cest_ 보우 포켓 니트 카디건",
+    "point": "핑크 니트 카디건, 리본 포켓이 포인트",
+    "price": 107008,
+    "was": 128000,
+    "tags": "카디건 니트 핑크 리본",
+    "image": "images/17.jpg",
+    "links": [
+      {
+        "label": "W컨셉",
+        "url": "https://www.wconcept.co.kr/Product/308854556"
+      }
+    ]
+  },
+  {
+    "num": 18,
+    "cat": "fashion",
+    "store": "사뿐 SAPPUN",
+    "name": "케이트 스웨이드 리본 플랫슈즈 1cm",
+    "point": "1cm 플랫에 리본 장식, 스웨이드 버터·브라운",
+    "price": 42170,
+    "tags": "플랫슈즈 리본 스웨이드 사뿐",
+    "image": "images/18.jpg",
+    "links": [
+      {
+        "label": "W컨셉",
+        "url": "https://www.wconcept.co.kr/Product/307583546"
+      }
+    ]
+  },
+  {
+    "num": 19,
+    "cat": "fashion",
+    "store": "소보 SOVO",
+    "name": "몰리 메리제인 털안감 플랫슈즈 1cm",
+    "point": "털안감 메리제인, 겨울에도 1cm 낮은 굽",
+    "price": 31601,
+    "tags": "메리제인 플랫슈즈 털안감 겨울",
+    "image": "images/19.jpg",
+    "links": [
+      {
+        "label": "W컨셉",
+        "url": "https://www.wconcept.co.kr/Product/307624967"
+      }
+    ]
+  },
+  {
+    "num": 20,
+    "cat": "fashion",
+    "store": "조셉앤스테이시",
+    "name": "럭키 플리츠 니트 S (Starry)",
+    "point": "니트 플리츠 미니백, 17가지 색 중에",
+    "price": 40664,
+    "tags": "가방 니트백 플리츠 미니백",
+    "image": "images/20.jpg",
+    "links": [
+      {
+        "label": "W컨셉",
+        "url": "https://www.wconcept.co.kr/Product/301706797"
+      }
+    ]
+  },
+  {
+    "num": 21,
+    "cat": "fashion",
+    "store": "블로우 BLOW",
+    "name": "테디백 (플리스)",
+    "point": "플리스 테디백, 크림과 초콜릿 두 색",
+    "price": 47872,
+    "tags": "가방 테디백 플리스 크림",
+    "image": "images/21.jpg",
+    "links": [
+      {
+        "label": "W컨셉",
+        "url": "https://www.wconcept.co.kr/Product/304120751"
+      }
+    ]
+  },
+  {
+    "num": 22,
+    "cat": "fashion",
+    "store": "핑크파인애플",
+    "name": "WINKY POP 리본 네크리스 (실버)",
+    "point": "리본 포인트 목걸이, 니트 위에 하나",
+    "price": 29000,
+    "tags": "목걸이 네크리스 리본 실버 액세서리",
+    "image": "images/22.jpg",
+    "links": [
+      {
+        "label": "핑크파인애플",
+        "url": "https://pinkpineapple.co.kr/product/detail.html?product_no=5680"
+      }
+    ]
+  },
+  {
+    "num": 23,
+    "cat": "fashion",
+    "store": "핑크파인애플",
+    "name": "SWEETHEART LINE 스타킹 (아이보리)",
+    "point": "아이보리 스타킹, 겨울 코디 마무리로",
+    "price": 33000,
+    "tags": "스타킹 양말 아이보리 겨울",
+    "image": "images/23.jpg",
+    "links": [
+      {
+        "label": "핑크파인애플",
+        "url": "https://pinkpineapple.co.kr/product/detail.html?product_no=5675"
+      }
+    ]
+  },
+  {
+    "num": 24,
+    "cat": "fashion",
+    "store": "핑크파인애플",
+    "name": "ANGEL PUFFY 니트 스크런치",
+    "point": "니트 스크런치, 머리 묶는 날의 작은 포인트",
+    "price": 39000,
+    "tags": "스크런치 머리끈 니트 소품",
+    "image": "images/24.jpg",
+    "links": [
+      {
+        "label": "핑크파인애플",
+        "url": "https://pinkpineapple.co.kr/product/detail.html?product_no=5677"
+      }
+    ]
+  },
+  {
+    "num": 25,
+    "cat": "post",
+    "store": "티스토리",
+    "name": "가습기, 사기 전 확인할 5가지",
+    "point": "한국소비자원 13종 비교시험으로 정리한 방식·가습량·유지비·소음·안전",
+    "kw": "가습기 5가지",
+    "sub": "TISTORY · 읽기",
+    "tags": "가습기 유지비 소음 안전 비교",
+    "links": [
+      {
+        "label": "글 읽기",
+        "url": "https://eunjidoll.tistory.com/80"
+      }
+    ]
+  },
+  {
+    "num": 26,
+    "cat": "post",
+    "store": "네이버 블로그",
+    "name": "고향사랑기부제, 10만 원이 남는 이유",
+    "point": "세액공제·답례품까지, 신청 전에 확인할 것만 추렸습니다",
+    "kw": "고향사랑기부제",
+    "sub": "NAVER BLOG · 읽기",
+    "tags": "고향사랑기부제 세액공제 답례품",
+    "links": [
+      {
+        "label": "글 읽기",
+        "url": "https://blog.naver.com/eunjidoll_/224496930642"
+      }
+    ]
+  },
+  {
+    "num": 27,
+    "cat": "post",
+    "store": "네이버 블로그",
+    "name": "국가건강검진, 올해 안에 받는 방법",
+    "point": "대상자 확인부터 예약·결과까지 한 번에",
+    "kw": "국가건강검진",
+    "sub": "NAVER BLOG · 읽기",
+    "tags": "국가건강검진 검진 예약 대상",
+    "links": [
+      {
+        "label": "글 읽기",
+        "url": "https://blog.naver.com/eunjidoll_/224495911239"
+      }
+    ]
+  }
+]

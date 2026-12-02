@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CÉLESTINE 셀레스틴 · 번호별 쇼핑</title>
+<meta name="description" content="영상에서 안내한 번호로 바로 찾는 셀레스틴 셀렉션. 뷰티·리빙·패션 아이템과 블로그 글을 01번부터 모았습니다.">
+<meta name="theme-color" content="#F7F2E9">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CÉLESTINE · 번호별 쇼핑">
+<meta property="og:description" content="영상에서 안내한 번호로 바로 찾는 셀레스틴 셀렉션.">
+<meta property="og:image" content="https://imej9055-max.github.io/assets/og_placeholder.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://imej9055-max.github.io/">
+<meta property="og:site_name" content="CÉLESTINE">
+<link rel="canonical" href="https://imej9055-max.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --ivory:#F7F2E9;
+  --paper:#FCFAF5;
+  --sand:#EFE7D9;
+  --line:#E5DCCB;
+  --line-2:#D8CBB6;
+  --ink:#222A33;
+  --navy:#2E3A48;
+  --body:#4C5761;
+  --muted:#8C8475;
+  --gold:#A78E63;
+  --blue:#9FB6C6;
+  --blue-deep:#5E788C;
+  --serif:"Cormorant Garamond","Noto Serif KR",serif;
+  --serif-ko:"Noto Serif KR",serif;
+  --sans:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ivory);color:var(--ink);
+  font-family:var(--sans);font-size:15px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(1100px 520px at 50% -12%,#FFFDF7 0%,rgba(255,253,247,0) 62%);
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+mark{background:rgba(167,142,99,.16);color:inherit;padding:0 1px;border-radius:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:focus-visible{outline:2px solid var(--blue-deep);outline-offset:3px}
+
+.shell{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:0 20px}
+@media(min-width:760px){.shell{padding:0 40px}}
+
+/* ── top bar ───────────────────────────────────────────── */
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0 15px;border-bottom:1px solid var(--line)}
+.wordmark{font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:.44em;text-transform:uppercase;color:var(--navy);padding-left:.44em}
+.topbar__note{font-family:var(--serif);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+@media(max-width:520px){.wordmark{font-size:13px;letter-spacing:.3em;padding-left:.3em}.topbar__note{font-size:9.5px;letter-spacing:.14em}}
+
+/* ── hero ──────────────────────────────────────────────── */
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 20px;align-items:center;text-align:center}
+.hero__art{order:-1}
+.crest{width:104px;height:104px;margin:0 auto;border-radius:2px}
+.crest-plate{width:140px;margin:0 auto;padding:10px;background:#F8F3EA;border:1px solid rgba(167,142,99,.34);box-shadow:0 12px 28px rgba(46,58,72,.06)}
+.crest-plate img{width:100%;height:auto;display:block}
+.eyebrow{font-family:var(--serif);font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+.hero h1{font-family:var(--serif-ko);font-weight:500;font-size:clamp(25px,6.6vw,42px);line-height:1.36;letter-spacing:-.015em;color:var(--navy);margin:0}
+.hero h1 .keep{white-space:nowrap}
+.hero h1 em{font-style:normal;position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.05em;height:1px;background:var(--gold);opacity:.6}
+.hero h1 .u::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:1px;background:var(--gold);opacity:.55}
+.hero__lede{font-size:13px;line-height:1.8;color:var(--body);margin:14px auto 0;max-width:50ch}
+.hero__sign{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--gold);letter-spacing:.06em;margin-top:12px}
+@media(min-width:900px){
+  .hero{grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:56px;text-align:left;padding:54px 0 44px}
+  .hero__art{order:0}
+  .crest{width:100%;max-width:300px;height:auto}
+  .crest-plate{width:100%;max-width:314px;padding:16px}
+  .hero__lede{margin-left:0;margin-right:0;font-size:14px}
+  .hero h1{font-size:clamp(30px,3.1vw,40px)}
+}
+
+/* ── social bar ────────────────────────────────────────── */
+.socialbar{display:flex;flex-wrap:nowrap;align-items:center;gap:2px;padding:11px 0 12px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.socialbar::-webkit-scrollbar{display:none}
+.socialbar__label{flex:0 0 auto;font-family:var(--serif);font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);padding-right:12px}
+.socialbar a{flex:0 0 auto;font-size:11.5px;letter-spacing:.04em;color:var(--body);padding:4px 9px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}
+.socialbar a:hover{background:rgba(159,182,198,.18);color:var(--navy)}
+.socialbar a[aria-disabled="true"]{color:#BEB6A6;cursor:default;text-decoration:none}
+.socialbar a[aria-disabled="true"]:hover{background:none;color:#BEB6A6}
+
+/* ── notice ────────────────────────────────────────────── */
+.notice{display:block;margin:18px 0 0;padding:13px 15px;background:rgba(252,250,245,.75);border:1px solid var(--line);border-left:2px solid var(--gold);border-radius:2px}
+.notice p{margin:0;font-size:11.5px;line-height:1.75;color:#6E675A}
+.notice b{color:var(--navy);font-weight:600}
+.notice details{margin-top:5px}
+.notice summary{font-size:11px;color:var(--muted);cursor:pointer;letter-spacing:.02em;list-style:none;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.notice summary::-webkit-details-marker{display:none}
+.notice summary::after{content:"+";font-size:12px;color:var(--gold)}
+.notice details[open] summary::after{content:"–"}
+.notice details ul{margin:8px 0 0;padding-left:14px;font-size:11px;line-height:1.8;color:#7A7365}
+
+/* ── finder ────────────────────────────────────────────── */
+.finder{position:sticky;top:0;z-index:30;margin-top:12px;background:rgba(247,242,233,.975);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.finder__inner{padding:14px 0 0}
+.search{position:relative;display:flex;align-items:center;background:var(--paper);border:1px solid var(--line-2);border-radius:999px;transition:border-color .2s,box-shadow .2s}
+.search:focus-within{border-color:var(--blue-deep);box-shadow:0 0 0 4px rgba(159,182,198,.16)}
+.search__icon{position:absolute;left:17px;width:17px;height:17px;color:var(--gold);pointer-events:none}
+.search input{flex:1;min-width:0;background:none;border:0;outline:0;padding:13px 44px 13px 45px;font-size:14px;font-family:var(--sans);color:var(--ink);letter-spacing:-.01em}
+.search input::placeholder{color:#A79E8E}
+.search__clear{position:absolute;right:9px;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;color:#9B9384;font-size:15px;line-height:1;opacity:0;pointer-events:none;transition:opacity .2s}
+.search__clear.is-on{opacity:1;pointer-events:auto}
+.search__clear:hover{background:rgba(216,203,182,.35);color:var(--navy)}
+.search__hint{position:absolute;right:14px;font-size:10px;letter-spacing:.1em;color:#B3AA99;pointer-events:none}
+@media(max-width:560px){.search__hint{display:none}}
+
+.chips{display:flex;align-items:center;gap:8px;padding:12px 0 2px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips__label{flex:0 0 auto;font-size:10.5px;letter-spacing:.1em;color:var(--muted);padding-right:2px}
+.chip{flex:0 0 auto;font-family:var(--serif);font-size:13.5px;letter-spacing:.06em;padding:5px 12px 6px;border:1px solid var(--line-2);border-radius:999px;color:var(--navy);background:rgba(252,250,245,.6);transition:background .2s,color .2s,border-color .2s}
+.chip:hover{background:var(--navy);border-color:var(--navy);color:#FBF8F1}
+
+.tabs{display:flex;gap:14px;padding:14px 0 0;overflow-x:auto;scrollbar-width:none;border-top:1px solid rgba(229,220,203,.7);margin-top:12px}
+@media(max-width:700px){.tabs{-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 26px),transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 26px),transparent 100%)}}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;position:relative;padding:0 1px 12px;font-size:12px;color:var(--muted);white-space:nowrap;transition:color .2s}
+.tab::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:transparent;transition:background .2s}
+.tab:hover{color:var(--navy)}
+.tab.is-active{color:var(--navy);font-weight:600}
+.tab.is-active::after{background:var(--navy)}
+.tab .n{font-family:var(--serif);font-size:10.5px;color:var(--gold);margin-left:2px;vertical-align:2px}
+
+/* ── index head ────────────────────────────────────────── */
+.indexhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;padding:34px 0 6px}
+.indexhead h2{font-family:var(--serif);font-size:13px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--navy);margin:0}
+.indexhead h2 span{color:var(--gold);margin-left:8px;letter-spacing:.1em}
+.indexhead p{margin:0;font-size:11px;letter-spacing:.02em;color:var(--muted)}
+.howto{font-size:12px;line-height:1.75;color:#7D7668;margin:10px 0 0;max-width:70ch}
+.howto b{color:var(--navy);font-weight:600}
+
+.status{display:none;align-items:center;gap:10px;margin-top:14px;padding:9px 14px;background:rgba(159,182,198,.14);border-radius:2px;font-size:12px;color:var(--navy)}
+.status.is-on{display:flex}
+.status button{font-size:11px;text-decoration:underline;text-underline-offset:3px;color:var(--blue-deep)}
+
+/* ── grid ──────────────────────────────────────────────── */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 13px;padding:22px 0 64px}
+.grid.is-single{grid-template-columns:minmax(0,220px);justify-content:center;padding-top:32px}
+@media(min-width:640px){.grid.is-single{grid-template-columns:minmax(0,260px)}}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 20px}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 24px;padding-bottom:80px}}
+
+.card{display:flex;flex-direction:column;min-width:0;scroll-margin-top:170px}
+.card__media{position:relative;display:block;aspect-ratio:4/5;background:var(--sand);overflow:hidden;border-radius:2px}
+.card__media img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.card:hover .card__media img{transform:scale(1.035)}
+.num{position:absolute;left:8px;top:8px;width:37px;height:37px;display:grid;place-items:center;border-radius:50%;background:rgba(252,250,245,.94);border:1px solid rgba(216,203,182,.85);box-shadow:0 6px 18px rgba(46,58,72,.12);font-family:var(--serif);font-size:16.5px;font-weight:500;letter-spacing:.02em;color:var(--navy)}
+@media(min-width:640px){.num{width:44px;height:44px;font-size:19px;left:10px;top:10px}}
+.ad{position:absolute;right:8px;top:9px;font-size:8px;letter-spacing:.16em;color:#948B79;background:rgba(252,250,245,.78);padding:2px 4px;border-radius:2px}
+.card.is-hit .num{background:var(--navy);color:#FBF8F1;border-color:var(--navy)}
+
+.plate{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(155deg,#F4EDE0 0%,#EFE6D5 52%,#E9DFCC 100%)}
+.card[data-cat="living"] .plate{background:linear-gradient(155deg,#EEF1F1 0%,#E7ECEC 52%,#DFE7E7 100%)}
+.card[data-cat="living"] .plate::before{border-color:rgba(120,140,150,.24)}
+.card[data-cat="living"] .plate svg{stroke:#8FA2A8}
+.card[data-cat="living"] .plate__cap{color:#93A3A8}
+.plate::before{content:"";position:absolute;inset:11px;border:1px solid rgba(167,142,99,.26);border-radius:1px}
+.plate svg{width:42%;max-width:118px;height:auto;fill:none;stroke:#AC9C7D;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.plate__cap{position:absolute;left:0;right:0;bottom:15px;text-align:center;font-size:9px;letter-spacing:.14em;color:#AB9C80}
+
+.card__body{padding:11px 2px 0;display:flex;flex-direction:column;flex:1}
+.card__cat{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.card__name{font-size:13.5px;font-weight:600;line-height:1.5;letter-spacing:-.01em;color:var(--ink);margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(min-width:640px){.card__name{font-size:14.5px}}
+.card__point{font-size:11.5px;line-height:1.65;color:var(--muted);margin:5px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card__post{margin:7px 0 0;font-size:10.5px;line-height:1.6}
+.card__post a{color:var(--blue-deep);text-decoration:underline;text-underline-offset:2px;text-decoration-color:rgba(94,120,140,.35)}
+.card__post + .card__post{margin-top:2px}
+.card__price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;margin:9px 0 0}
+.now{font-size:15px;font-weight:700;letter-spacing:-.02em;color:var(--navy)}
+.now small{font-size:11px;font-weight:600;margin-left:1px}
+.was{font-size:10.5px;color:#AAA192;text-decoration:line-through}
+.off{font-size:10px;font-weight:700;color:var(--blue-deep);background:rgba(159,182,198,.2);padding:2px 5px;border-radius:2px;letter-spacing:.01em}
+.card__foot{margin-top:auto;padding-top:10px}
+.cta{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:9px 8px;border:1px solid var(--line-2);border-radius:2px;font-size:11.5px;letter-spacing:.05em;color:var(--navy);transition:background .25s,color .25s,border-color .25s}
+.cta:hover{background:var(--navy);border-color:var(--navy);color:#FBF8F1}
+.cta span{transition:transform .25s}
+.cta:hover span{transform:translateX(3px)}
+
+/* post tile */
+.card--post .card__media{background:linear-gradient(155deg,#F5EFE4 0%,#EDE3D1 100%)}
+.posttile{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+.posttile::before{content:"";position:absolute;inset:11px;border:1px solid rgba(167,142,99,.26)}
+.posttile .k{font-family:var(--serif);font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.posttile .kw{font-family:var(--serif-ko);font-size:16px;line-height:1.5;color:var(--navy);margin:10px 0 0;letter-spacing:-.01em}
+.posttile .rule{width:26px;height:1px;background:var(--gold);opacity:.6;margin:12px 0}
+.posttile .sub{font-size:9.5px;letter-spacing:.12em;color:#A2947C}
+
+/* empty */
+.empty{grid-column:1/-1;text-align:center;padding:64px 10px 70px;color:var(--muted)}
+.empty p{margin:0;font-family:var(--serif-ko);font-size:15px;line-height:1.9;color:var(--navy)}
+.empty small{display:block;margin-top:8px;font-size:11.5px;color:var(--muted)}
+.empty button{margin-top:18px;font-size:11.5px;letter-spacing:.06em;border:1px solid var(--line-2);border-radius:999px;padding:8px 18px;color:var(--navy)}
+.empty button:hover{background:var(--navy);color:#FBF8F1;border-color:var(--navy)}
+
+/* ── footer ────────────────────────────────────────────── */
+.footer{border-top:1px solid var(--line);padding:34px 0 54px;background:linear-gradient(180deg,rgba(252,250,245,0) 0%,rgba(252,250,245,.65) 100%)}
+.footer__top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding-bottom:20px;border-bottom:1px solid rgba(229,220,203,.8)}
+.footer__brand{display:flex;align-items:center;gap:10px}
+.footer__brand img{width:36px;height:36px;border-radius:50%}
+.footer__brand b{font-family:var(--serif);font-size:13px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--navy)}
+.footer__brand span{display:block;font-size:10px;letter-spacing:.14em;color:var(--muted);margin-top:2px}
+.footer__links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11px;color:var(--body)}
+.footer__links a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.footer p.disc{margin:20px 0 0;font-size:10.5px;line-height:1.9;color:#87806F}
+.footer p.disc strong{color:#6E675A;font-weight:600}
+.footer .copy{margin:14px 0 0;font-family:var(--serif);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#A69D8A}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  .card:hover .card__media img{transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="shell">
+  <div class="topbar">
+    <a class="wordmark" href="#">Célestine</a>
+    <p class="topbar__note">Curated Shop · No.01–27</p>
+  </div>
+
+  <nav class="socialbar" id="socialbar" aria-label="셀레스틴 채널"></nav>
+
+  <section class="hero">
+    <div class="hero__art">
+      <div class="crest-plate"><img src="assets/crest.jpg" alt="셀레스틴 크레스트" width="600" height="600"></div>
+    </div>
+    <div>
+      <p class="eyebrow">Célestine Selection · Winter 2026</p>
+      <h1>영상에서 알려드린 <span class="keep"><em>번호</em> 하나로,</span><br>셀레스틴의 작은 편집숍</h1>
+      <p class="hero__lede">뷰티·리빙·패션 아이템과 블로그 글을 01번부터 모았습니다. 프로필 링크로 들어와 <b>번호만 기억</b>해 두세요.</p>
+      <p class="hero__sign">— Célestine</p>
+    </div>
+  </section>
+</header>
+
+<main class="shell">
+
+  <div class="finder" id="finder">
+    <div class="finder__inner">
+      <div class="search">
+        <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="M15.8 15.8 20.5 20.5"/></svg>
+        <label class="sr-only" for="q">번호나 상품명으로 찾기</label>
+        <input id="q" type="text" inputmode="search" autocomplete="off" placeholder="번호나 상품명으로 찾기 — 07, 가습기, 크림">
+        <span class="search__hint" aria-hidden="true">번호 · 상품명</span>
+        <button class="search__clear" id="clear" type="button" aria-label="검색어 지우기">×</button>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="카테고리"></div>
+    </div>
+  </div>
+
+  <div class="notice">
+    <p><b>제휴 마케팅 고지</b> — 이 페이지는 제휴 마케팅 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 링크를 통해 구매하셔도 구매자에게 추가 비용은 없습니다.</p>
+    <details>
+      <summary>전체 고지 보기</summary>
+      <ul>
+        <li>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</li>
+        <li>이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.</li>
+        <li>W컨셉·핑크파인애플 링크는 제휴 링크가 아닌 상품 페이지입니다.</li>
+        <li>가격·재고·배송 조건은 판매처가 정하며, 표시 가격은 아래 날짜에 확인한 값입니다.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="indexhead">
+    <h2>The Index <span id="totalLabel"></span></h2>
+    <p id="basis"></p>
+  </div>
+  <p class="howto">영상에서 <b>“프로필 링크 → 07번”</b> 이렇게 안내드리면, 위 검색창에 <b>07</b>을 넣거나 아래 07번 카드를 누르세요. 번호는 새 아이템이 들어올 때마다 뒤에 이어 붙습니다.</p>
+
+  <div class="status" id="status" role="status" aria-live="polite"></div>
+
+  <div class="grid" id="grid" role="tabpanel"></div>
+</main>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="assets/crest.jpg" alt="" width="600" height="600">
+        <div>
+          <b>Célestine</b>
+          <span>셀레스틴 · 셀렉션</span>
+        </div>
+      </div>
+      <nav class="footer__links" id="footerLinks" aria-label="셀레스틴 채널"></nav>
+    </div>
+    <p class="disc"><strong>대가성 문구</strong> — 이 페이지는 제휴 마케팅 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 쿠팡 파트너스·네이버 쇼핑 커넥트 활동이 포함되어 있습니다.<br>
+    표시 가격은 판매처 기준이며 쿠폰·특가에 따라 달라집니다. 상품 이미지는 각 판매처가 제공한 컷이고, 사진이 아직 없는 아이템은 번호와 카테고리만 표시했습니다.</p>
+    <p class="copy">© 2026 Célestine · All rights reserved</p>
+  </div>
+</footer>
+
+<script>
+/* ─────────────────────────────────────────────────────────────
+   수정 안내
+   1) 아이템 추가/수정 : 아래 ITEMS 배열(또는 같은 폴더의 data.json)
+   2) 채널 링크        : 아래 SOCIALS 배열
+   3) 사진             : images/ 폴더에 파일을 넣고 ITEMS의 image 값에 경로 입력
+   ───────────────────────────────────────────────────────────── */
+
+const CONFIG = {
+  priceBasis: '2026. 12. 02.',
+  featured: [1, 5, 10, 18]   // 검색창 아래 '최근 안내한 번호' 칩
+};
+
+const SOCIALS = [
+  { id:'tiktok',    label:'틱톡',        url:'https://www.tiktok.com/@eunji_im_' },
+  { id:'clip',      label:'네이버 클립', url:'https://naver.me/GRDrXjcd' }, // 클립 공유 링크(확인 2026-12-02)
+  { id:'tistory',   label:'티스토리',    url:'https://eunjidoll.tistory.com' },
+  { id:'naver',     label:'네이버 블로그', url:'https://blog.naver.com/eunjidoll_' },
+  { id:'instagram', label:'인스타그램',  url:'https://www.instagram.com/im.eunji' },
+  { id:'threads',   label:'스레드',      url:'https://www.threads.net/@im.eunji' },
+  { id:'youtube',   label:'유튜브',      url:'https://www.youtube.com/@eunji-im' }
+];
+
+const CATEGORIES = [
+  { id:'all',     label:'전체' },
+  { id:'beauty',  label:'뷰티·바디' },
+  { id:'living',  label:'리빙·가전' },
+  { id:'fashion', label:'패션·잡화' },
+  { id:'post',    label:'블로그 글' }
+];
+
+const NAVER = 'https://naver.me/';
+const COUPANG = 'https://link.coupang.com/a/';
+
+const ITEMS = [
+  /* ── 뷰티·바디 ─────────────────────────────── */
+  { num:1, cat:'beauty', store:'미라클뮤즈', name:'아하바하 메디크림 35g',
+    point:'볼·입가 당김이 심한 날, 얼굴 전용 고농축 크림 (10g당 8,257원)',
+    price:28900, was:149800, tags:'보습 크림 건조 얼굴 메디크림 겨울', icon:'jar',
+    links:[{label:'쿠팡', url:COUPANG+'i7wPNEZ9fU', affiliate:true},
+           {label:'네이버', url:NAVER+'xrzp4R3k', affiliate:true}] },
+
+  { num:2, cat:'beauty', store:'잇퓨 it:fu', name:'순율 크림 50ml (결크림)',
+    point:'좁쌀·요철 자리에 바르는 결 보정 크림, 한 통 50ml',
+    price:24900, tags:'좁쌀 요철 결크림 나이아신아마이드 보습', icon:'tube',
+    links:[{label:'네이버', url:NAVER+'GbyUW35C', affiliate:true}],
+    post:{ label:'결크림 후기 읽기', url:'https://blog.naver.com/eunjidoll_/224492642820' } },
+
+  { num:3, cat:'beauty', store:'숙성', name:'안동 오곡 발효 진정 장벽 크림 55ml',
+    point:'발효 진정 라인의 장벽 크림, 건조한 밤 마무리로',
+    price:29600, tags:'발효 진정 장벽 크림 건조', icon:'jar',
+    links:[{label:'네이버', url:NAVER+'FuNuxcPA', affiliate:true}] },
+
+  { num:4, cat:'beauty', store:'숙성', name:'안동 오곡 발효 진정 윤기 세럼 33ml',
+    point:'같은 라인의 윤기 세럼, 크림 바로 앞 단계',
+    price:24000, tags:'세럼 윤기 발효 진정', icon:'dropper',
+    links:[{label:'네이버', url:NAVER+'F1aZ8COm', affiliate:true}] },
+
+  { num:5, cat:'beauty', store:'맥스클리닉', name:'멜라토닌샷 글로우 물광 버블팩 80ml',
+    point:'세안 후 5분, 물광 올리는 버블팩 한 번',
+    price:34000, tags:'버블팩 물광 마스크 팩', icon:'mask',
+    links:[{label:'네이버', url:NAVER+'FvTq8xGX', affiliate:true}] },
+
+  { num:6, cat:'beauty', store:'모두봄', name:'올데이 헤어틴트 (새치 커버 스틱)',
+    point:'흰머리 뿌리만 살짝, 마스카라처럼 쓱',
+    price:16900, tags:'새치 흰머리 헤어틴트 커버 뿌리', icon:'stick',
+    links:[{label:'네이버', url:NAVER+'GGG4KzwO', affiliate:true}] },
+
+  { num:7, cat:'beauty', store:'오프온 offon', name:'약산성 비건 샴푸 (맥주효모)',
+    point:'두피 가려움·냄새 고민 쪽, 약산성 데일리 샴푸',
+    price:24800, tags:'샴푸 두피 탈모 비건 맥주효모', icon:'bottle',
+    links:[{label:'네이버', url:NAVER+'FvTq8xGB', affiliate:true}] },
+
+  { num:8, cat:'beauty', store:'우디브 woodiv', name:'식물성 두피 샴푸 500ml',
+    point:'각질·정수리 냄새 쪽, 500ml 대용량',
+    price:23600, tags:'샴푸 두피 각질 냄새 대용량', icon:'bottle',
+    links:[{label:'네이버', url:NAVER+'xPYN4VWn', affiliate:true}] },
+
+  { num:9, cat:'beauty', store:'밀본', name:'올디브보떼 셀프염모제',
+    point:'뿌리 염색만 셀프로, 4,930원 한 통',
+    price:4930, tags:'염색 새치 커버 셀프 염모제', icon:'tube',
+    links:[{label:'네이버', url:NAVER+'5B0xNUj0', affiliate:true}] },
+
+  /* ── 리빙·가전 ─────────────────────────────── */
+  { num:10, cat:'living', store:'에어메이드 AIRMADE', name:'가열 살균 가습기 아쿠아마린 9002 (AMH-9002)',
+    point:'한국소비자원 비교시험과 같은 모델, 열풍 건조 세척',
+    price:169000, was:279000, tags:'가습기 가열 살균 아기 신생아 9002', icon:'steam',
+    links:[{label:'네이버', url:NAVER+'FbVTuRI6', affiliate:true}],
+    post:{ label:'가습기 사기 전 확인할 5가지', url:'https://eunjidoll.tistory.com/80' } },
+
+  { num:11, cat:'living', store:'쿠쿠 COCUK', name:'스팀100 급속가열 스테인리스 3.8L (CH-MS301FW)',
+    point:'스팀 100℃, 스테인리스 3.8L 대용량 가열식',
+    price:210000, was:299000, tags:'가습기 가열 스팀 스테인리스 쿠쿠', icon:'steam',
+    links:[{label:'네이버', url:NAVER+'GDQlbcS6', affiliate:true}] },
+
+  { num:12, cat:'living', store:'듀플렉스', name:'무드등 초음파 가습기 3.5L (DP-G50UH)',
+    point:'원룸·서재용 3.5L, 무드등 겸용 통세척',
+    price:23800, was:36900, tags:'가습기 초음파 원룸 무드등 사무실', icon:'mist',
+    links:[{label:'네이버', url:NAVER+'IFEyKjU7', affiliate:true}] },
+
+  { num:13, cat:'living', store:'신일 SHINIL', name:'초음파 가습기 4L (SUH-CLR4L)',
+    point:'4L 넉넉한 통, 4만 원대 초음파 가습기',
+    price:41750, tags:'가습기 초음파 4L 신일', icon:'mist',
+    links:[{label:'쿠팡', url:COUPANG+'i7aDGdN9hI', affiliate:true}] },
+
+  /* ── 패션·잡화 ─────────────────────────────── */
+  { num:14, cat:'fashion', store:'쎄무아듀 CEST', name:'Cest_ 레이스 플라워 벨벳 긴팔 티',
+    point:'화이트 레이스 벨벳, 겨울 안감처럼 부드럽게',
+    price:57624, was:98000, tags:'벨벳 레이스 화이트 긴팔 티셔츠', image:'images/14.jpg',
+    links:[{label:'W컨셉', url:'https://www.wconcept.co.kr/Product/308853794'}] },
+
+  { num:15, cat:'fashion', store:'쎄무아듀 CEST', name:'Cest_ 레이스 퍼프 슬리브 블라우스',
+    point:'퍼프 소매로 어깨선이 부드럽게 떨어지는 블라우스',
+    price:76032, was:108000, tags:'블라우스 퍼프 레이스 화이트', image:'images/15.jpg',
+    links:[{label:'W컨셉', url:'https://www.wconcept.co.kr/Product/308854275'}] },
+
+  { num:16, cat:'fashion', store:'쎄무아듀 CEST', name:'Cest_ 폴카도트 레이스 레이어드 스커트',
+    point:'폴카도트 레이스가 층처럼 겹치는 롱 스커트',
+    price:83776, was:136000, tags:'스커트 레이스 폴카도트 롱', image:'images/16.jpg',
+    links:[{label:'W컨셉', url:'https://www.wconcept.co.kr/Product/308852320'}] },
+
+  { num:17, cat:'fashion', store:'쎄무아듀 CEST', name:'Cest_ 보우 포켓 니트 카디건',
+    point:'핑크 니트 카디건, 리본 포켓이 포인트',
+    price:107008, was:128000, tags:'카디건 니트 핑크 리본', image:'images/17.jpg',
+    links:[{label:'W컨셉', url:'https://www.wconcept.co.kr/Product/308854556'}] },
+
+  { num:18, cat:'fashion', store:'사뿐 SAPPUN', name:'케이트 스웨이드 리본 플랫슈즈 1cm',
+    point:'1cm 플랫에 리본 장식, 스웨이드 버터·브라운',
+    price:42170, tags:'플랫슈즈 리본 스웨이드 사뿐', image:'images/18.jpg',
+    links:[{label:'W컨셉', url:'https://www.wconcept.co.kr/Product/307583546'}] },
+
+  { num:19, cat:'fashion', store:'소보 SOVO', name:'몰리 메리제인 털안감 플랫슈즈 1cm',
+    point:'털안감 메리제인, 겨울에도 1cm 낮은 굽',
+    price:31601, tags:'메리제인 플랫슈즈 털안감 겨울', image:'images/19.jpg',
+    links:[{label:'W컨셉', url:'https://www.wconcept.co.kr/Product/307624967'}] },
+
+  { num:20, cat:'fashion', store:'조셉앤스테이시', name:'럭키 플리츠 니트 S (Starry)',
+    point:'니트 플리츠 미니백, 17가지 색 중에',
+    price:40664, tags:'가방 니트백 플리츠 미니백', image:'images/20.jpg',
+    links:[{label:'W컨셉', url:'https://www.wconcept.co.kr/Product/301706797'}] },
+
+  { num:21, cat:'fashion', store:'블로우 BLOW', name:'테디백 (플리스)',
+    point:'플리스 테디백, 크림과 초콜릿 두 색',
+    price:47872, tags:'가방 테디백 플리스 크림', image:'images/21.jpg',
+    links:[{label:'W컨셉', url:'https://www.wconcept.co.kr/Product/304120751'}] },
+
+  { num:22, cat:'fashion', store:'핑크파인애플', name:'WINKY POP 리본 네크리스 (실버)',
+    point:'리본 포인트 목걸이, 니트 위에 하나',
+    price:29000, tags:'목걸이 네크리스 리본 실버 액세서리', image:'images/22.jpg',
+    links:[{label:'핑크파인애플', url:'https://pinkpineapple.co.kr/product/detail.html?product_no=5680'}] },
+
+  { num:23, cat:'fashion', store:'핑크파인애플', name:'SWEETHEART LINE 스타킹 (아이보리)',
+    point:'아이보리 스타킹, 겨울 코디 마무리로',
+    price:33000, tags:'스타킹 양말 아이보리 겨울', image:'images/23.jpg',
+    links:[{label:'핑크파인애플', url:'https://pinkpineapple.co.kr/product/detail.html?product_no=5675'}] },
+
+  { num:24, cat:'fashion', store:'핑크파인애플', name:'ANGEL PUFFY 니트 스크런치',
+    point:'니트 스크런치, 머리 묶는 날의 작은 포인트',
+    price:39000, tags:'스크런치 머리끈 니트 소품', image:'images/24.jpg',
+    links:[{label:'핑크파인애플', url:'https://pinkpineapple.co.kr/product/detail.html?product_no=5677'}] },
+
+  /* ── 블로그 글 ─────────────────────────────── */
+  { num:25, cat:'post', store:'티스토리', name:'가습기, 사기 전 확인할 5가지',
+    point:'한국소비자원 13종 비교시험으로 정리한 방식·가습량·유지비·소음·안전',
+    kw:'가습기 5가지', sub:'TISTORY · 읽기', tags:'가습기 유지비 소음 안전 비교',
+    links:[{label:'글 읽기', url:'https://eunjidoll.tistory.com/80'}] },
+
+  { num:26, cat:'post', store:'네이버 블로그', name:'고향사랑기부제, 10만 원이 남는 이유',
+    point:'세액공제·답례품까지, 신청 전에 확인할 것만 추렸습니다',
+    kw:'고향사랑기부제', sub:'NAVER BLOG · 읽기', tags:'고향사랑기부제 세액공제 답례품',
+    links:[{label:'글 읽기', url:'https://blog.naver.com/eunjidoll_/224496930642'}] },
+
+  { num:27, cat:'post', store:'네이버 블로그', name:'국가건강검진, 올해 안에 받는 방법',
+    point:'대상자 확인부터 예약·결과까지 한 번에',
+    kw:'국가건강검진', sub:'NAVER BLOG · 읽기', tags:'국가건강검진 검진 예약 대상',
+    links:[{label:'글 읽기', url:'https://blog.naver.com/eunjidoll_/224495911239'}] }
+];
+
+/* ── icons ────────────────────────────────────────────── */
+const ICONS = {
+  jar:`<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="24" width="32" height="27" rx="5"/><rect x="21" y="14" width="22" height="8" rx="3"/><path d="M24 40h16"/></svg>`,
+  tube:`<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="23" y="10" width="18" height="7" rx="2"/><path d="M24 17h16l3 8v23a5 5 0 0 1-5 5H26a5 5 0 0 1-5-5V25z"/><path d="M26 34h12"/></svg>`,
+  dropper:`<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="25" y="8" width="14" height="9" rx="2"/><path d="M27 17v6h10v-6"/><rect x="19" y="23" width="26" height="31" rx="4"/><path d="M32 38c3.2 3.4 4.8 5.4 4.8 7.6a4.8 4.8 0 0 1-9.6 0c0-2.2 1.6-4.2 4.8-7.6z"/></svg>`,
+  mask:`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M17 21h30v24a6 6 0 0 1-6 6H23a6 6 0 0 1-6-6z"/><path d="M17 21l4-7h22l4 7"/><circle cx="27" cy="35" r="3"/><circle cx="37" cy="41" r="2.2"/><circle cx="38" cy="32" r="1.7"/></svg>`,
+  stick:`<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="27" y="8" width="10" height="10" rx="2"/><rect x="24" y="18" width="16" height="38" rx="3"/><path d="M28 28h8"/></svg>`,
+  bottle:`<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="28" y="7" width="8" height="6" rx="1.5"/><rect x="24" y="13" width="16" height="43" rx="7"/><path d="M28 30h10"/></svg>`,
+  steam:`<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="34" width="28" height="22" rx="5"/><path d="M26 34v-4h6v4"/><path d="M18 44h28"/><path d="M31 28c2-3 2-6 0-9"/><path d="M23 28c-1.6-2.6-1.6-5 0-7.4"/><path d="M39 28c1.6-2.6 1.6-5 0-7.4"/></svg>`,
+  mist:`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 46a16 16 0 0 1 32 0"/><path d="M13 46h38"/><path d="M24 56h16"/><path d="M31 35c1.6-3.4 1.6-6.6 0-10"/><path d="M40 38c1.2-2.6 1.2-5 0-7.6"/><path d="M23 38c-1.2-2.6-1.2-5 0-7.6"/></svg>`
+};
+
+/* ── helpers ──────────────────────────────────────────── */
+const $ = (s, el = document) => el.querySelector(s);
+const pad = n => String(n).padStart(2, '0');
+const fmt = n => n.toLocaleString('ko-KR');
+const norm = s => String(s || '').toLowerCase().replace(/\s+/g, '');
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function hl(text, q) {
+  if (!q) return esc(text);
+  const i = String(text).toLowerCase().indexOf(q.toLowerCase());
+  if (i < 0) return esc(text);
+  return esc(text.slice(0, i)) + '<mark>' + esc(text.slice(i, i + q.length)) + '</mark>' + esc(text.slice(i + q.length));
+}
+
+const catLabel = id => (CATEGORIES.find(c => c.id === id) || {}).label || '';
+
+/* ── state ────────────────────────────────────────────── */
+const state = { cat:'all', raw:'', num:null, text:'' };
+
+function parseQuery(raw) {
+  const t = raw.trim();
+  const compact = norm(t).replace(/^#/, '').replace(/번$/, '').replace(/^no\.?/, '');
+  const m = compact.match(/^0*(\d{1,2})$/);
+  return { raw:t, num: m ? Number(m[1]) : null, text: norm(t) };
+}
+
+function visibleItems() {
+  return ITEMS.filter(it => {
+    if (state.cat !== 'all' && it.cat !== state.cat) return false;
+    if (!state.raw) return true;
+    if (state.num !== null) return it.num === state.num;
+    const hay = norm([it.num, pad(it.num), it.name, it.store, it.point, it.kw, it.tags].filter(Boolean).join(' '));
+    return hay.includes(state.text);
+  });
+}
+
+/* ── renderers ────────────────────────────────────────── */
+function mediaHTML(it, eager) {
+  if (it.cat === 'post') {
+    return `<div class="posttile"><span class="k">Archive</span>
+      <p class="kw">${esc(it.kw || it.name)}</p><span class="rule"></span>
+      <span class="sub">${esc(it.sub || '읽기')}</span></div>`;
+  }
+  if (it.image) {
+    return `<img src="${esc(it.image)}" alt="${esc(it.name)}" width="640" height="800" loading="${eager ? 'eager' : 'lazy'}" decoding="async">`;
+  }
+  return `<div class="plate" aria-hidden="true">${ICONS[it.icon] || ICONS.jar}<span class="plate__cap">실물 사진 준비 중</span></div>`;
+}
+
+function priceHTML(it) {
+  if (it.cat === 'post' || !it.price) return '';
+  const off = it.was ? Math.floor((1 - it.price / it.was) * 100) : 0;
+  return `<div class="card__price"><span class="now">${fmt(it.price)}<small>원</small></span>${
+    it.was ? `<s class="was">${fmt(it.was)}원</s><span class="off">${off}%</span>` : ''}</div>`;
+}
+
+function cardHTML(it, idx) {
+  const isPost = it.cat === 'post';
+  const main = (it.links && it.links[0]) || null;
+  const extra = (it.links || []).slice(1);
+  const ctaLabel = isPost ? '글 읽기' : (main && main.affiliate ? '구매하기' : '상품 보기');
+  const q = state.num === null ? state.raw.trim() : '';
+
+  return `<article class="card${isPost ? ' card--post' : ''}" id="n${pad(it.num)}" data-cat="${it.cat}">
+    <a class="card__media" href="${esc(main ? main.url : '#')}" target="_blank" rel="noopener ${main && main.affiliate ? 'sponsored' : 'nofollow'}" aria-label="${esc(it.name)} ${ctaLabel}">
+      ${mediaHTML(it, idx < 4)}
+      <span class="num">${pad(it.num)}</span>
+      ${main && main.affiliate ? '<span class="ad">AD</span>' : ''}
+    </a>
+    <div class="card__body">
+      <p class="card__cat">${esc(catLabel(it.cat))} · ${esc(it.store)}</p>
+      <h3 class="card__name">${hl(it.name, q)}</h3>
+      <p class="card__point">${esc(it.point)}</p>
+      ${it.post ? `<p class="card__post"><a href="${esc(it.post.url)}" target="_blank" rel="noopener">${esc(it.post.label)} →</a></p>` : ''}
+      ${extra.map(l => `<p class="card__post"><a href="${esc(l.url)}" target="_blank" rel="noopener ${l.affiliate ? 'sponsored' : 'nofollow'}">${esc(l.label)}에서 보기 →</a></p>`).join('')}
+      ${priceHTML(it)}
+      <div class="card__foot">
+        <a class="cta" href="${esc(main ? main.url : '#')}" target="_blank" rel="noopener ${main && main.affiliate ? 'sponsored' : 'nofollow'}">${ctaLabel} <span>→</span></a>
+      </div>
+    </div>
+  </article>`;
+}
+
+function renderSocials() {
+  const html = `<span class="socialbar__label">Channel</span>` + SOCIALS.map(s => s.url
+    ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" title="${esc(s.label)}">${esc(s.label)}</a>`
+    : `<a aria-disabled="true" title="${esc(s.label)} · 주소 준비 중">${esc(s.label)}</a>`
+  ).join('');
+  $('#socialbar').innerHTML = html;
+  $('#footerLinks').innerHTML = SOCIALS.map(s => s.url
+    ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`
+    : `<a aria-disabled="true">${esc(s.label)}</a>`
+  ).join('');
+}
+
+function renderTabs() {
+  const count = id => id === 'all' ? ITEMS.length : ITEMS.filter(i => i.cat === id).length;
+  $('#tabs').innerHTML = CATEGORIES.map(c =>
+    `<button class="tab${state.cat === c.id ? ' is-active' : ''}" role="tab" aria-selected="${state.cat === c.id}" data-cat="${c.id}">${esc(c.label)}<span class="n">${count(c.id)}</span></button>`
+  ).join('');
+}
+
+function renderChips() {
+  $('#chips').innerHTML = `<span class="chips__label">최근 안내한 번호</span>` +
+    CONFIG.featured.map(n => {
+      const it = ITEMS.find(i => i.num === n);
+      return it ? `<button class="chip" data-num="${n}" title="${esc(it.name)}">${pad(n)}</button>` : '';
+    }).join('');
+}
+
+function renderStatus(n) {
+  const el = $('#status');
+  const active = !!(state.raw || state.cat !== 'all');
+  el.classList.toggle('is-on', active);
+  if (!active) { el.innerHTML = ''; return; }
+  let msg;
+  if (state.num !== null) msg = `번호 <b>${pad(state.num)}</b>만 보고 있어요 · ${n ? '1개' : '0개'}`;
+  else if (state.raw) msg = `‘${esc(state.raw)}’ 검색 결과 ${n}개`;
+  else msg = `${esc(catLabel(state.cat))} ${n}개`;
+  el.innerHTML = `<span>${msg}</span><button type="button" id="reset">전체 보기</button>`;
+}
+
+function render() {
+  const list = visibleItems();
+  const q = state.num === null ? state.raw.trim() : '';
+  $('#grid').innerHTML = list.length
+    ? list.map((it, i) => cardHTML(it, i)).join('')
+    : `<div class="empty">
+        <p>${state.num !== null ? `번호 ${pad(state.num)}번은 아직 없어요.` : `‘${esc(state.raw)}’에 해당하는 아이템이 없어요.`}</p>
+        <small>번호는 01번부터 ${pad(ITEMS.length)}번까지 있습니다. 번호나 상품명으로 다시 찾아보세요.</small>
+        <button type="button" id="reset2">전체 보기</button>
+      </div>`;
+  renderStatus(list.length);
+  $('#grid').classList.toggle('is-single', list.length === 1);
+  ['reset', 'reset2'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('click', clearAll);
+  });
+  $('#totalLabel').textContent = `No.01–${pad(ITEMS.length)}`;
+}
+
+/* ── interactions ─────────────────────────────────────── */
+function apply(raw, {syncHash = true} = {}) {
+  const pq = parseQuery(raw);
+  state.raw = pq.raw;
+  state.num = pq.num;
+  state.text = pq.text;
+  const input = $('#q');
+  if (input.value !== pq.raw) input.value = pq.raw;
+  $('#clear').classList.toggle('is-on', !!pq.raw);
+  if (syncHash) {
+    const target = pq.num !== null ? '#' + pad(pq.num) : (pq.raw ? '' : '');
+    if (target) history.replaceState(null, '', target);
+    else if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  }
+  render();
+  const hit = document.querySelector('.card.is-hit');
+  if (hit) hit.classList.remove('is-hit');
+  if (pq.num !== null) {
+    const card = document.getElementById('n' + pad(pq.num));
+    if (card) card.classList.add('is-hit');
+  }
+}
+
+function clearAll() {
+  state.cat = 'all';
+  apply('', {syncHash: true});
+  renderTabs();
+}
+
+function init() {
+  renderSocials();
+  renderTabs();
+  renderChips();
+  $('#basis').textContent = `가격 ${CONFIG.priceBasis} 확인 기준`;
+  render();
+
+  const input = $('#q');
+  input.addEventListener('input', e => apply(e.target.value));
+  input.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { e.preventDefault(); e.target.value = ''; apply(''); }
+  });
+  $('#clear').addEventListener('click', () => { input.value = ''; apply(''); input.focus(); });
+
+  $('#tabs').addEventListener('click', e => {
+    const b = e.target.closest('.tab');
+    if (!b) return;
+    state.cat = b.dataset.cat;
+    renderTabs();
+    render();
+  });
+
+  $('#chips').addEventListener('click', e => {
+    const b = e.target.closest('.chip');
+    if (!b) return;
+    apply(pad(b.dataset.num));
+    const card = document.getElementById('n' + pad(b.dataset.num));
+    if (card) card.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  window.addEventListener('hashchange', () => {
+    const hm = location.hash.match(/^#0*(\d{1,2})$/);
+    if (!hm) return;
+    const hn = Number(hm[1]);
+    if (ITEMS.some(i => i.num === hn)) apply(pad(hn), {syncHash:false});
+  });
+
+  const m = location.hash.match(/^#0*(\d{1,2})$/);
+  if (m) {
+    const n = Number(m[1]);
+    if (ITEMS.some(i => i.num === n)) {
+      apply(pad(n), {syncHash: false});
+      const card = document.getElementById('n' + pad(n));
+      if (card) setTimeout(() => card.scrollIntoView({behavior:'smooth', block:'center'}), 120);
+    }
+  }
+
+  /* data.json 이 있으면 그 내용을 우선 사용 (호스팅 시 상품 수정은 data.json 만 고치면 됩니다) */
+  if (location.protocol === 'http:' || location.protocol === 'https:') {
+    fetch('data.json', {cache:'no-store'})
+      .then(r => r.ok ? r.json() : null)
+      .then(d => {
+        if (Array.isArray(d) && d.length) {
+          ITEMS.length = 0;
+          ITEMS.push(...d);
+          renderTabs(); renderChips(); render();
+        }
+      })
+      .catch(() => {});
+  }
+}
+
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
