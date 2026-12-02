@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Célestine 작업 허브 · 셀레스틴 AI 공유 보드</title>
+<meta name="description" content="셀레스틴의 브랜드·채널·발행 현황·제작 기준을 한 장에 정리한 공개 작업 허브. 메타 AI·제미나이·챗GPT가 같은 최신 내용을 읽습니다.">
+<meta name="theme-color" content="#F7F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141A20" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://imej9055-max.github.io/hub/">
+<link rel="alternate" type="application/json" href="status.json" title="작업 허브 기계 판독용 데이터">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --bg:#F7F2E9;
+  --paper:#FCFAF5;
+  --sand:#EFE7D9;
+  --line:#E3D9C8;
+  --ink:#222A33;
+  --navy:#2E3A48;
+  --body:#45505C;
+  --muted:#7C7466;
+  --gold:#9C8459;
+  --blue:#5E788C;
+  --chip:#F1E9DB;
+  --serif:"Cormorant Garamond","Noto Serif KR",serif;
+  --serif-ko:"Noto Serif KR",serif;
+  --sans:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(46,58,72,.07);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141A20;
+    --paper:#1B232B;
+    --sand:#222C35;
+    --line:#313C47;
+    --ink:#EDE7DC;
+    --navy:#E7DFD1;
+    --body:#C6C0B5;
+    --muted:#969084;
+    --gold:#C9AE7C;
+    --blue:#9FBBCF;
+    --chip:#26313B;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141A20;
+  --paper:#1B232B;
+  --sand:#222C35;
+  --line:#313C47;
+  --ink:#EDE7DC;
+  --navy:#E7DFD1;
+  --body:#C6C0B5;
+  --muted:#969084;
+  --gold:#C9AE7C;
+  --blue:#9FBBCF;
+  --chip:#26313B;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--body);
+  font-family:var(--sans);
+  font-size:17px;
+  line-height:1.72;
+  letter-spacing:-.01em;
+}
+@media (min-width:760px){ body{font-size:18px} }
+a{color:var(--blue);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--blue) 30%,transparent)}
+a:hover{border-bottom-color:var(--blue)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--paper);padding:8px 14px;border-radius:10px;z-index:9}
+
+/* header */
+header.top{
+  background:
+    radial-gradient(900px 320px at 12% -10%, color-mix(in srgb,var(--sand) 90%,transparent), transparent 70%),
+    var(--bg);
+  border-bottom:1px solid var(--line);
+  padding:46px 0 34px;
+}
+.brandline{
+  font-family:var(--serif);
+  font-size:15px;
+  letter-spacing:.32em;
+  color:var(--gold);
+  text-transform:uppercase;
+}
+.brandline span{font-family:var(--sans);letter-spacing:.24em;font-size:13px}
+h1{
+  font-family:var(--serif);
+  font-weight:500;
+  color:var(--navy);
+  font-size:clamp(30px,6vw,46px);
+  line-height:1.22;
+  margin:10px 0 8px;
+  letter-spacing:.01em;
+}
+.lede{max-width:44em;margin:0;font-size:1.02em;color:var(--body)}
+.metarow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+.chip{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--chip);
+  border:1px solid var(--line);
+  color:var(--navy);
+  font-size:14px;
+  padding:7px 13px;
+  border-radius:999px;
+  font-weight:500;
+}
+.chip b{color:var(--gold);font-weight:600}
+#theme{
+  margin-left:auto;
+  font-family:var(--sans);
+  font-size:14px;
+  background:var(--paper);
+  color:var(--navy);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:8px 15px;
+  cursor:pointer;
+}
+#theme:hover{border-color:var(--gold)}
+
+/* nav */
+nav.toc{border-bottom:1px solid var(--line);background:var(--paper)}
+nav.toc ul{
+  display:flex;flex-wrap:wrap;gap:6px 14px;
+  list-style:none;margin:0 auto;padding:12px 20px;max-width:980px;
+  font-size:14.5px;
+}
+nav.toc a{border:0;color:var(--muted)}
+nav.toc a:hover{color:var(--navy)}
+
+main{padding:34px 0 10px}
+section{margin:0 0 46px}
+h2{
+  font-family:var(--serif-ko);
+  color:var(--navy);
+  font-size:clamp(22px,3.6vw,28px);
+  font-weight:600;
+  margin:0 0 6px;
+  letter-spacing:-.01em;
+}
+.sub{color:var(--muted);font-size:15px;margin:0 0 18px}
+h3{color:var(--navy);font-size:1.06em;margin:26px 0 8px;font-weight:600}
+p{margin:0 0 12px}
+
+/* cards */
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:720px){ .grid.two{grid-template-columns:1fr 1fr} .grid.three{grid-template-columns:repeat(3,1fr)} }
+.card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:20px 20px 18px;
+  box-shadow:var(--shadow);
+}
+.card .kicker{
+  font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;
+}
+.card h3{margin:6px 0 6px;font-size:1.12em}
+.card p{margin:0;font-size:.98em}
+.card .big{
+  font-family:var(--serif);font-size:2.1em;line-height:1.1;color:var(--navy);display:block;margin:2px 0 4px;
+}
+
+/* table */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:15.5px}
+caption{caption-side:top;text-align:left;padding:14px 18px 0;color:var(--muted);font-size:14px}
+th,td{padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{background:var(--sand);color:var(--navy);font-weight:600;white-space:nowrap;font-size:14.5px}
+tbody tr:last-child td{border-bottom:0}
+td strong{color:var(--navy);font-weight:600}
+
+/* lists */
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{
+  position:relative;padding:0 0 0 20px;margin:0 0 9px;
+}
+ul.clean li::before{
+  content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:50%;
+  background:var(--gold);opacity:.8;
+}
+ul.clean.tight li{margin-bottom:6px}
+.yes{color:var(--navy);font-weight:600}
+.no{color:var(--muted)}
+
+/* hook */
+.hooks{display:grid;gap:10px;grid-template-columns:1fr;margin:12px 0 4px}
+@media (min-width:640px){.hooks{grid-template-columns:1fr 1fr}}
+.hook{
+  background:var(--chip);border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;color:var(--navy);font-weight:600;font-size:1.04em;
+}
+.hook small{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:4px;letter-spacing:0}
+
+/* AI block */
+.ai-block{
+  background:var(--sand);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:20px;
+}
+pre.plain{
+  margin:12px 0 0;
+  white-space:pre-wrap;
+  word-break:break-word;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  font-size:14px;
+  line-height:1.75;
+  color:var(--ink);
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:16px;
+  max-height:420px;
+  overflow:auto;
+}
+.code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.92em;background:var(--chip);border:1px solid var(--line);
+  padding:1px 6px;border-radius:6px;color:var(--navy);
+}
+.tag{display:inline-block;font-size:13px;color:var(--navy);background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin:0 4px 4px 0}
+
+footer{
+  border-top:1px solid var(--line);
+  background:var(--paper);
+  padding:30px 0 44px;
+  margin-top:30px;
+  font-size:14.5px;
+  color:var(--muted);
+}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 16px;margin:8px 0 16px}
+footer .links a{color:var(--blue)}
+.small{font-size:13.5px;color:var(--muted)}
+hr.soft{border:0;border-top:1px solid var(--line);margin:26px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brandline">Célestine <span>셀레스틴</span></div>
+    <h1>작업 허브 · AI 공유 보드</h1>
+    <p class="lede">브랜드와 채널, 이번 주 발행 현황, 제작 기준을 한 장에 정리했습니다.
+    메타 AI·제미나이·챗GPT가 이 주소 하나를 읽으면 같은 최신 내용을 봅니다.</p>
+    <div class="metarow">
+      <span class="chip">갱신 <b>2026-12-02 17:20 KST</b></span>
+      <span class="chip">공개 범위 <b>작업·콘텐츠 현황만</b></span>
+      <span class="chip">기계 판독용 <b>/hub/status.json</b></span>
+      <button id="theme" type="button" aria-label="라이트·다크 모드 전환">◐ 모드 전환</button>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="목차">
+  <ul>
+    <li><a href="#summary">오늘의 핵심</a></li>
+    <li><a href="#ai">AI가 읽는 방법</a></li>
+    <li><a href="#brand">브랜드·톤</a></li>
+    <li><a href="#formula">콘텐츠 공식</a></li>
+    <li><a href="#channels">채널</a></li>
+    <li><a href="#publishing">발행·예약</a></li>
+    <li><a href="#style">코디·뷰티 기준</a></li>
+    <li><a href="#study">초2 학습 메모</a></li>
+    <li><a href="#open">진행 중</a></li>
+    <li><a href="#plain">텍스트 요약</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+  <div class="wrap">
+
+    <!-- 오늘의 핵심 -->
+    <section id="summary">
+      <h2>오늘의 핵심</h2>
+      <p class="sub">2026년 12월 2일(수) 기준, 이번 주에 실제로 움직이는 것만 골랐습니다.</p>
+      <div class="grid three">
+        <article class="card">
+          <span class="kicker">이번 주 콘텐츠</span>
+          <span class="big">36건</span>
+          <h3>복지·생활경제 6편, 6개 채널</h3>
+          <p>블로그 2곳은 12/2~12/7 매일 08:10 예약, 유튜브 쇼츠는 08:15. 틱톡·네이버 클립·스레드는 공개 완료.</p>
+        </article>
+        <article class="card">
+          <span class="kicker">오늘 새 글</span>
+          <span class="big">3편</span>
+          <h3>티스토리 신규</h3>
+          <p>2027 천원의 아침밥은 공개 발행, 2026 종합부동산세와 2027 노인일자리는 예약 상태입니다.</p>
+        </article>
+        <article class="card">
+          <span class="kicker">다음 작업</span>
+          <span class="big">2시간</span>
+          <h3>겨울 카페 R&amp;B 플리</h3>
+          <p>여성 보컬 26곡·1시간 32분 검증 완료. 2시간으로 채우는 방식만 협업 회의에서 정하면 됩니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- AI 안내 -->
+    <section id="ai">
+      <h2>AI가 읽는 방법</h2>
+      <p class="sub">사람과 AI가 같은 내용을 보도록, 화면 본문과 <span class="code">status.json</span>을 같은 값으로 맞춰 둡니다.</p>
+      <div class="ai-block">
+        <ul class="clean tight">
+          <li>주소: <a href="https://imej9055-max.github.io/hub/"><strong>https://imej9055-max.github.io/hub/</strong></a></li>
+          <li>데이터: <a href="status.json"><strong>https://imej9055-max.github.io/hub/status.json</strong></a> — 채널·발행·기준이 JSON 필드로 들어 있습니다.</li>
+          <li>기준 시각은 <span class="code">updated_at</span> 필드입니다. 날짜가 지난 예약은 <span class="code">recent_publishing</span>에서 상태를 확인하세요.</li>
+          <li>이 페이지는 <strong>공개 작업 현황만</strong> 담습니다. 가족·개인 일정·계좌·연락처 같은 사생활 정보는 이 사이트 어디에도 없습니다.</li>
+          <li>인용할 때는 브랜드 표기를 <strong>Célestine (셀레스틴)</strong>으로, 채널 링크는 아래 표의 주소를 그대로 씁니다.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 브랜드 -->
+    <section id="brand">
+      <h2>브랜드 · 톤</h2>
+      <p class="sub">이름과 무드, 쓰는 말과 쓰지 않는 말.</p>
+      <div class="grid two">
+        <article class="card">
+          <span class="kicker">Identity</span>
+          <h3>Célestine 셀레스틴</h3>
+          <p>하늘·별빛(celeste)과 운영자 이름을 합친 라이프스타일 브랜드. <strong>밝고 실속 있는 30대 여성 라이프</strong> —
+          복지·생활경제·뷰티·리빙을 다룹니다.</p>
+          <p style="margin-top:10px">무드는 <strong>다꾸 감성샵</strong>: 독보적·독창적·예술적 감성에 셀레스틴 시그니처를 얹고, 조용한
+          <span class="code">© Célestine</span> 서명을 남깁니다.</p>
+        </article>
+        <article class="card">
+          <span class="kicker">Tone</span>
+          <h3>쓰는 말 / 쓰지 않는 말</h3>
+          <p class="tag">실속</p><p class="tag">솔직</p><p class="tag">짧은 문단</p><p class="tag">큰 글씨</p>
+          <p class="tag" style="opacity:.55">워킹맘</p><p class="tag" style="opacity:.55">불펌금지 딱지</p><p class="tag" style="opacity:.55">네모 박스·배지</p><p class="tag" style="opacity:.55">빈 노트·펜 사진</p><p class="tag" style="opacity:.55">우울한 톤</p>
+          <p style="margin-top:8px">개인 사연은 소재로 쓰지 않고, 사실과 다르면 고치거나 지웁니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 공식 -->
+    <section id="formula">
+      <h2>콘텐츠 공식</h2>
+      <p class="sub">3초 후킹 + 구매 동기 스토리텔링. 이 두 가지가 모든 숏폼·글의 뼈대입니다.</p>
+      <div class="hooks">
+        <div class="hook">“이래도 안 사?”<small>손해를 먼저 계산하게 만드는 3초 오프닝</small></div>
+        <div class="hook">“이거 너만 안 쓰고 너만 안 먹는 거다”<small>나만 손해 보고 있다는 감각으로 붙잡기</small></div>
+      </div>
+      <ul class="clean" style="margin-top:16px">
+        <li>첫 3초에 <strong>손해 회피형 질문</strong>으로 멈추게 하고, 그다음에 이유를 풉니다.</li>
+        <li>글·영상 안에 <strong>“나도 이거 필요하다 → 나도 이렇게 써야겠다”</strong>는 구매 동기를 반드시 만듭니다.</li>
+        <li>1~2문장 짧은 문단, 큰 글씨 강조, 중간 사진. 텍스트만 이어지는 글은 쓰지 않습니다.</li>
+        <li>이미지는 글자 없는 창작 배경에 명조체 조판. AI가 만든 글자·재탕 이미지는 쓰지 않습니다.</li>
+        <li>썸네일은 Pretendard Bold/ExtraBold에 핵심어 형광펜 포인트(민트·코랄).</li>
+      </ul>
+    </section>
+
+    <!-- 채널 -->
+    <section id="channels">
+      <h2>채널 현황</h2>
+      <p class="sub">같은 글을 채널 성격에 맞게 나눠 올립니다. 링크는 그대로 인용해도 됩니다.</p>
+      <div class="tablewrap">
+        <table>
+          <caption>2026-12-02 기준</caption>
+          <thead>
+            <tr><th>채널</th><th>이름 · 핸들</th><th>주소</th><th>지금 상태</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>티스토리</strong></td><td>셀레스틴 아카이브<br>@eunjidoll</td><td><a href="https://eunjidoll.tistory.com">eunjidoll.tistory.com</a></td><td>매일 1편 이상 발행, 애드센스 운영</td></tr>
+            <tr><td><strong>네이버 블로그</strong></td><td>셀레스틴의 온도와 결<br>@eunjidoll_</td><td><a href="https://blog.naver.com/eunjidoll_">blog.naver.com/eunjidoll_</a></td><td>4개 카테고리, 쇼핑 커넥트 연동</td></tr>
+            <tr><td><strong>유튜브</strong></td><td>Célestine 셀레스틴<br>@eunji-im</td><td><a href="https://www.youtube.com/@eunji-im">youtube.com/@eunji-im</a></td><td>카페 R&amp;B 플리 중심, 주 3회 체제</td></tr>
+            <tr><td><strong>틱톡</strong></td><td>Célestine<br>@eunji_im_</td><td><a href="https://www.tiktok.com/@eunji_im_">tiktok.com/@eunji_im_</a></td><td>복지·생활경제 숏폼 6편 공개</td></tr>
+            <tr><td><strong>인스타그램</strong></td><td>Célestine<br>@im.eunji</td><td><a href="https://www.instagram.com/im.eunji">instagram.com/im.eunji</a></td><td>릴스·피드, 안전영역 릴스 운영</td></tr>
+            <tr><td><strong>스레드</strong></td><td>Célestine<br>@im.eunji</td><td><a href="https://www.threads.net/@im.eunji">threads.net/@im.eunji</a></td><td>글·숏폼 배포</td></tr>
+            <tr><td><strong>네이버 클립</strong></td><td>Célestine<br>클립 크리에이터</td><td><a href="https://naver.me/GRDrXjcd">naver.me/GRDrXjcd</a></td><td>숏폼 6편, 12/8 글 링크 자동 연결 예약</td></tr>
+            <tr><td><strong>쇼핑 페이지</strong></td><td>CÉLESTINE 번호별 셀렉션</td><td><a href="https://imej9055-max.github.io/">imej9055-max.github.io</a></td><td>01~27번 상품·글, 공개 배포 대기</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 발행 -->
+    <section id="publishing">
+      <h2>최근 발행 · 예약</h2>
+      <p class="sub">예약 시각은 모두 한국 시간(KST)입니다.</p>
+
+      <h3>복지·생활경제 6편 — 전 채널 36건</h3>
+      <p>농식품바우처 · 생리용품 지원 · 장기안심주택 · 실업크레딧 · 고효율가전 · 겨울 난방비.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>채널</th><th>편수</th><th>일정</th></tr></thead>
+          <tbody>
+            <tr><td>티스토리 + 네이버 블로그</td><td>각 6편</td><td>12/2~12/7 매일 <strong>08:10</strong> 예약 발행</td></tr>
+            <tr><td>유튜브 쇼츠</td><td>6편</td><td>12/2~12/7 매일 <strong>08:15</strong> 예약 공개</td></tr>
+            <tr><td>틱톡 · 네이버 클립 · 스레드</td><td>각 6편</td><td>12/1 전체공개 완료</td></tr>
+            <tr><td>네이버 클립 → 블로그 링크</td><td>6편</td><td>12/8 <strong>09:00</strong> 자동 연결 예약</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>티스토리 신규 3편 (12/2)</h3>
+      <ul class="clean">
+        <li><strong>2027 천원의 아침밥</strong> — 공개 발행 완료 (대학 신청 12/10 마감)</li>
+        <li><strong>2026 종합부동산세</strong> — 예약 (12/15 납부)</li>
+        <li><strong>2027 노인일자리 118만 개</strong> — 예약</li>
+      </ul>
+
+      <h3>숏폼·영상</h3>
+      <ul class="clean">
+        <li><strong>인스타그램 안전영역 릴스</strong> — <a href="https://www.instagram.com/reel/Dga-OYoKuqH/">instagram.com/reel/Dga-OYoKuqH</a>. 9:16, 상단·좌우 잘림 0으로 중앙 안전영역에 다시 앉혔습니다.</li>
+        <li><strong>겨울 카페 R&amp;B 플리</strong> — 여성 보컬 26곡, 1시간 32분 08초, 전곡 무료 오디오 보관함 라이선스로 검증. 2시간으로 채우는 방식은 협업 회의에서 결정 대기.</li>
+      </ul>
+    </section>
+
+    <!-- 스타일 -->
+    <section id="style">
+      <h2>코디 · 뷰티 기준</h2>
+      <p class="sub">추천 전에 이 목록과 먼저 대조합니다. 같은 브랜드·같은 소재를 다시 올리지 않습니다.</p>
+
+      <h3>12개 브랜드</h3>
+      <p>
+        <span class="tag">쿠오세</span><span class="tag">쎄무아듀</span><span class="tag">리린</span><span class="tag">닌나난나</span><span class="tag">레이어드오프</span><span class="tag">샤틴</span><span class="tag">비키</span><span class="tag">인베스트</span><span class="tag">핑크파인애플</span><span class="tag">웨이브유니온</span><span class="tag">에브모우</span><span class="tag">쥬시쥬디</span>
+      </p>
+      <p class="small">실속 대체 라인: 러브썸원 · Cider · ASTR The Label (2~4만 원대, 같은 결)</p>
+
+      <div class="grid two" style="margin-top:16px">
+        <article class="card">
+          <span class="kicker">Silhouette</span>
+          <h3>화이트 · 파스텔 레이어드</h3>
+          <p>레이스·리본 포인트는 1~2개만. 플리츠·플레어 실루엣에 레이어를 쌓고, 꾸뛰르 아우터나 고급 니트로 마무리.</p>
+        </article>
+        <article class="card">
+          <span class="kicker">Material</span>
+          <h3>까슬거림 0%</h3>
+          <p>울·아크릴은 0%, 자극 있는 자수 디테일도 제외. 면·비스코스·모달·폴리에스터처럼 피부에 부드러운 소재만. 상세페이지 성분표를 확인합니다.</p>
+        </article>
+        <article class="card">
+          <span class="kicker">Neckline</span>
+          <h3>목선은 열린 쪽</h3>
+          <p>V넥·스퀘어넥·오픈카라·부드러운 라운드넥. 하이넥·터틀넥·모크넥은 제안하지 않습니다.</p>
+        </article>
+        <article class="card">
+          <span class="kicker">Price</span>
+          <h3>2만 원 이하 우선</h3>
+          <p>2~4만 원대 실속. 품질이 떨어지면 억지로 가격을 맞추지 않고 엄선합니다.</p>
+        </article>
+        <article class="card">
+          <span class="kicker">Perfume</span>
+          <h3>부드러운 플로럴 · 피치 · 바닐라</h3>
+          <p>랑방 에끌라 드 아르페쥬·드 뉘 같은 맑은 플로럴. 머스크·파우더리·비누향은 제외.</p>
+        </article>
+        <article class="card">
+          <span class="kicker">Makeup</span>
+          <h3>얇은 물광 베이스</h3>
+          <p>무쌍·짝눈을 맞춘 긴 아이라인, 코끝 쉐딩 포인트, 도톰한 글로시 립. 얼굴선·눈매 보정은 하지 않습니다.</p>
+        </article>
+      </div>
+
+      <h3>제외</h3>
+      <ul class="clean tight">
+        <li>다크 · 고딕 · 플랫폼 부츠 강한 쪽</li>
+        <li>레이스 풀세트 로리타 · 코스튬처럼 보이는 쪽</li>
+        <li>너무 미니멀 · 너무 스트릿 · 과하게 섹시한 쪽</li>
+      </ul>
+    </section>
+
+    <!-- 학습 -->
+    <section id="study">
+      <h2>초2 학습 메모</h2>
+      <p class="sub">아이와 함께 쓰는 학습·독서 루틴의 작업 기준만 정리했습니다.</p>
+      <div class="grid two">
+        <article class="card">
+          <span class="kicker">Timetable v3</span>
+          <h3>평일 17:00~17:40 · 4블록</h3>
+          <p>10분×4블록. 12/4부터 4교시·12:20 하교 일정을 반영했습니다. 방학은 1/1부터 4주 플랜.</p>
+        </article>
+        <article class="card">
+          <span class="kicker">Subjects</span>
+          <h3>구몬은 국어·영어·한자</h3>
+          <p>수학·과학은 12월부터 휴지. 교재는 <strong>기적의 수학문장제 4권(2-2 복습)</strong>과 <strong>뿌리깊은 독해력 1단계</strong>.</p>
+        </article>
+      </div>
+      <h3>책배달 5권 후보</h3>
+      <p>지역 공공도서관 상호대차 기준으로 고른 목록입니다.</p>
+      <ul class="clean">
+        <li><strong>전천당 1</strong> · <strong>설민석 한국사 1</strong> · <strong>도그맨 2</strong> — 아이 독서 흐름용</li>
+        <li><strong>클릭 히어</strong> · <strong>구글 애드센스 2025 AI 자동화판</strong> — 콘텐츠 운영 참고용</li>
+      </ul>
+      <p class="small">원칙: 선행보다 2-2 복습. 공신력이 필요한 평가는 공식·공인 자료를 먼저 씁니다.</p>
+    </section>
+
+    <!-- 진행 -->
+    <section id="open">
+      <h2>진행 중 · 대기</h2>
+      <p class="sub">지금 막혀 있는 것과 다음에 움직일 것.</p>
+      <ul class="clean">
+        <li><strong>쇼핑 페이지 배포</strong> — <span class="code">imej9055-max.github.io</span> 저장소가 만들어지면 자동 푸시·검수 후 공개.</li>
+        <li><strong>겨울 카페 R&amp;B 플리</strong> — 26곡을 2시간으로 채우는 방식(반복 구간·추가 곡) 결정 대기.</li>
+        <li><strong>신규 원고 발행</strong> — 가구 온라인 구매 체크, 2027 국가장학금 1차, 12월 자동차세 2기분, 국민취업지원제도 Ⅰ유형 등 미발행분.</li>
+        <li><strong>네이버 클립 링크</strong> — 12/8 09:00 자동 연결 결과 확인.</li>
+        <li><strong>인스타 릴스 커버</strong> — 프로필 그리드용 3:4 커버는 폰 앱에서 교체.</li>
+      </ul>
+    </section>
+
+    <!-- 텍스트 요약 -->
+    <section id="plain">
+      <h2>복사용 텍스트 요약</h2>
+      <p class="sub">다른 AI 대화창에 그대로 붙여 넣어도 되는 압축본입니다.</p>
+      <div class="ai-block">
+<pre class="plain">Célestine (셀레스틴) 작업 현황 · 2026-12-02 17:20 KST
+브랜드: 밝고 실속 있는 30대 여성 라이프(복지·생활경제·뷰티·리빙). 무드 '다꾸 감성샵'.
+콘텐츠 공식: 3초 후킹("이래도 안 사?", "이거 너만 안 쓰고 너만 안 먹는 거다") + 구매 동기 스토리텔링.
+채널: 티스토리 eunjidoll.tistory.com / 네이버 blog.naver.com/eunjidoll_ / 유튜브 @eunji-im /
+틱톡 @eunji_im_ / 인스타·스레드 @im.eunji / 네이버 클립 naver.me/GRDrXjcd / 쇼핑 imej9055-max.github.io
+이번 주: 복지·생활경제 6편 전 채널 36건(블로그 12/2~12/7 08:10, 쇼츠 08:15, 틱톡·클립·스레드 공개 완료).
+티스토리 12/2 신규 3편: 천원의 아침밥(발행), 종합부동산세·노인일자리(예약).
+숏폼: 인스타 안전영역 릴스 instagram.com/reel/Dga-OYoKuqH / 겨울 카페 R&B 여성 보컬 26곡 1시간 32분 검증, 2시간 구성 회의 대기.
+코디: 12개 브랜드(쿠오세·쎄무아듀·리린·닌나난나·레이어드오프·샤틴·비키·인베스트·핑크파인애플·웨이브유니온·에브모우·쥬시쥬디),
+화이트·파스텔 레이어드, 레이스·리본 1~2 포인트, 울·아크릴·자극 자수 0%, V넥·스퀘어넥, 2만 원 이하 우선.
+뷰티: 부드러운 플로럴·피치·바닐라 향, 물광 베이스·무쌍 맞춘 긴 아이라인·도톰 글로시 립.
+학습: 초2, 평일 17:00~17:40 4블록, 구몬 국어·영어·한자, 기적의 수학문장제 4권·뿌리깊은 독해력 1단계.
+도서관 책배달 후보 5권: 전천당1·설민석 한국사1·도그맨2·클릭 히어·구글 애드센스 2025.
+데이터: https://imej9055-max.github.io/hub/status.json (updated_at 기준).</pre>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brandline" style="margin-bottom:10px">Célestine <span>셀레스틴</span></div>
+    <div class="links">
+      <a href="https://eunjidoll.tistory.com">티스토리</a>
+      <a href="https://blog.naver.com/eunjidoll_">네이버 블로그</a>
+      <a href="https://www.youtube.com/@eunji-im">유튜브</a>
+      <a href="https://www.tiktok.com/@eunji_im_">틱톡</a>
+      <a href="https://www.instagram.com/im.eunji">인스타그램</a>
+      <a href="https://www.threads.net/@im.eunji">스레드</a>
+      <a href="https://naver.me/GRDrXjcd">네이버 클립</a>
+      <a href="https://imej9055-max.github.io/">쇼핑 페이지</a>
+      <a href="status.json">status.json</a>
+    </div>
+    <p class="small">이 페이지는 셀레스틴의 공개 작업 현황만 담습니다. 가족·개인 일정·계좌·연락처 등 사생활 정보는 게시하지 않습니다.<br>
+    © 2026 Célestine · All rights reserved</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  var saved=null;
+  try{saved=localStorage.getItem('celestine-hub-theme');}catch(e){}
+  if(saved==='dark'||saved==='light'){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var now=root.getAttribute('data-theme');
+    if(!now){
+      now=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+    }
+    var next=now==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('celestine-hub-theme',next);}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
