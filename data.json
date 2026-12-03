@@ -464,5 +464,59 @@
         "url": "https://blog.naver.com/eunjidoll_/224495911239"
       }
     ]
+  },
+  {
+    "num": 28,
+    "cat": "living",
+    "store": "귀뚜라미 KITURAMI",
+    "name": "카본매트 온돌 KDM-923, K (165×200cm)",
+    "point": "소비자원 시험에서 위치별 온도편차 0.4℃로 가장 고르던 KDM-921의 같은 라인, K 사이즈",
+    "price": 194520,
+    "was": 398000,
+    "tags": "전기매트 탄소매트 카본매트 겨울 난방 매트",
+    "icon": "steam",
+    "links": [
+      {
+        "label": "쿠팡",
+        "url": "https://link.coupang.com/a/jaQnRrxPHM",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 29,
+    "cat": "living",
+    "store": "한일의료기",
+    "name": "워셔블 방수 온수매트 싱글 (1000×2000×18mm)",
+    "point": "보일러가 데운 물이 호스로 도는 온수매트, EMF 표기·물세탁 가능",
+    "price": 149000,
+    "was": 239000,
+    "tags": "온수매트 전기매트 겨울 난방 물세탁",
+    "icon": "mist",
+    "links": [
+      {
+        "label": "쿠팡",
+        "url": "https://link.coupang.com/a/jaQoQ6fPBA",
+        "affiliate": true
+      }
+    ]
+  },
+  {
+    "num": 30,
+    "cat": "living",
+    "store": "한일의료기",
+    "name": "프리미엄 탄소 카본 전기요 (싱글)",
+    "point": "부담 없는 가격의 국산 탄소 전기요, 첫 매트로",
+    "price": 38280,
+    "was": 69000,
+    "tags": "전기요 전기매트 탄소매트 겨울 난방 가성비",
+    "icon": "steam",
+    "links": [
+      {
+        "label": "쿠팡",
+        "url": "https://link.coupang.com/a/jaQpNWB8qO",
+        "affiliate": true
+      }
+    ]
   }
 ]
