@@ -25,6 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=" js";</script>
 <style>
 :root{
   --ivory:#FAF6EE;
@@ -111,8 +112,9 @@ body::before{
   margin:14px 0 0;text-indent:.18em;
 }
 .wordmark .small{
-  display:block;font-size:clamp(13px,3.4vw,19px);letter-spacing:.62em;color:var(--rose-deep);
-  margin-top:14px;text-indent:.62em;font-weight:400;
+  display:block;font-size:clamp(13px,3.4vw,19px);letter-spacing:.5em;color:var(--rose-deep);
+  margin-top:14px;text-indent:.5em;font-weight:400;
+  font-style:normal;
 }
 .rule{
   display:flex;align-items:center;justify-content:center;gap:12px;margin:20px auto 0;width:210px;
@@ -122,8 +124,8 @@ body::before{
 .rule i{width:5px;height:5px;background:var(--gold);transform:rotate(45deg);display:block}
 h1.headline{
   font-family:var(--serif);font-weight:400;color:var(--ink);
-  font-size:clamp(27px,6.4vw,42px);line-height:1.24;letter-spacing:.005em;
-  margin:22px auto 0;max-width:20ch;
+  font-size:clamp(27px,6.2vw,43px);line-height:1.26;letter-spacing:.005em;
+  margin:22px auto 0;max-width:26ch;
 }
 @media(min-width:900px){h1.headline{margin-left:0;margin-right:0}}
 h1.headline em{font-style:italic;color:var(--rose-deep)}
@@ -166,7 +168,7 @@ h1.headline em{font-style:italic;color:var(--rose-deep)}
     display:block;position:absolute;top:-18px;right:-16px;width:76px;height:76px;border-radius:50%;
     background:radial-gradient(circle at 34% 30%, #E7CFC7 0%, #C79490 55%, #A9716C 100%);
     box-shadow:0 10px 20px -12px rgba(120,70,64,.8), inset 0 0 0 6px rgba(255,255,255,.18), inset 0 0 22px rgba(120,70,64,.35);
-    display:grid;place-items:center;transform:rotate(-8deg);
+    display:grid;place-items:center;transform:rotate(-8deg);z-index:2;
   }
   .art .wax span{
     font-family:var(--serif);color:#FBF3EC;font-size:11px;letter-spacing:.16em;line-height:1.1;text-align:center;
@@ -312,7 +314,8 @@ footer .sub{margin-top:8px;font-size:10px;letter-spacing:.3em;text-transform:upp
 footer .copy{margin-top:20px;font-size:11px;letter-spacing:.14em;color:#A79A88}
 
 /* reveal */
-.rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.rv{transition:opacity .7s ease,transform .7s ease}
+.js .rv{opacity:0;transform:translateY(14px)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   .rv{opacity:1;transform:none;transition:none}
