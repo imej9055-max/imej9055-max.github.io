@@ -43,20 +43,20 @@
 <p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px">메뉴를 하나씩 고르면 조합이 안 맞아요. 인원과 날씨에 맞춰 이대로 주문하면 계산이 딱 떨어져요.</p>
 <p style="text-align:center;margin:6px 0 10px"><img src="https://imej9055-max.github.io/blog/20261216/card_3_combo.png" alt="홍천휴게소 인기 꿀조합 4가지 금액" style="max-width:100%;height:auto;border-radius:12px;"></p>
 <p style="margin:0 0 14px">&nbsp;</p>
-<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>① 대표 인기 조합 · 3인 34,000원</b><br>닭갈비화로구이 12,000 + 산골황태국밥 12,000 + 등심돈가스 10,000 = <b>34,000원</b><br>매콤한 것, 구수한 것, 바삭한 것이 한 상에 다 있어요. 셋이 와서 서로 나눠 먹기 가장 좋은 조합이에요.</p>
-<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>② 비 오는 날·겨울 따끈 조합 · 2~3인 23,000원</b><br>얼큰칼만두국 9,000 + 들깨감자옹심이 칼국수 10,000 + ex-라면 4,000 = <b>23,000원</b><br>국물 세 개로 몸부터 데우는 조합이에요. 칼만두국을 8,000원짜리 순한 맛으로 바꾸면 22,000원이 돼요.</p>
-<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>③ 초가성비 실속 조합 · 3인 19,500원</b><br>ex-라면 4,000 + 실속우동 5,500 + 등심돈가스 10,000 = <b>19,500원</b><br>셋이 먹고 2만 원이 안 되는 조합이에요. 대신 이름처럼 '실속' 쪽이라 양은 넉넉하지 않아요.</p>
-<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>④ 간식+커피 테이크아웃 조합 · 약 11,700원</b><br>소떡소떡 4,000 + 호두과자 10개 3,000 + 아메리카노 4,700 = <b>11,700원</b><br>식사 없이 출발만 서두를 때예요. 커피 값에 따라 11,000~11,700원 사이로 봐요.</p>
+<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>① 대표 인기 조합 · 3인 34,000원</b> — 닭갈비화로구이 12,000 + 산골황태국밥 12,000 + 등심돈가스 10,000 = <b>34,000원</b>. 매콤한 것, 구수한 것, 바삭한 것이 한 상에 다 있어요. 셋이 와서 나눠 먹기 가장 좋은 조합이에요.</p>
+<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>② 비 오는 날·겨울 따끈 조합 · 2~3인 23,000원</b> — 얼큰칼만두국 9,000 + 들깨감자옹심이 칼국수 10,000 + ex-라면 4,000 = <b>23,000원</b>. 국물 세 개로 몸부터 데우는 조합이에요. 칼만두국을 8,000원짜리 순한 맛으로 바꾸면 22,000원이 돼요.</p>
+<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>③ 초가성비 실속 조합 · 3인 19,500원</b> — ex-라면 4,000 + 실속우동 5,500 + 등심돈가스 10,000 = <b>19,500원</b>. 셋이 먹고 2만 원이 안 되는 조합이에요. 대신 이름처럼 '실속' 쪽이라 양은 넉넉하지 않아요.</p>
+<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>④ 간식+커피 테이크아웃 조합 · 약 11,700원</b> — 소떡소떡 4,000 + 호두과자 10개 3,000 + 아메리카노 4,700 = <b>11,700원</b>. 식사 없이 출발만 서두를 때예요. 커피 값에 따라 11,000~11,700원 사이로 봐요.</p>
 <p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px">4인이면 12,000원 하나 + 10,000원 둘 + 9,000원 국물 하나로 <b>41,000원</b>이면 딱 맞아요. 인원이 늘어도 계산 방식은 같아요.</p>
 <h2 data-ke-size="size21" style="font-size:24px;color:#1E4B3B;font-weight:700;margin:44px 0 14px">불호 — 주문 전에 알아야 할 5가지</h2>
 <p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px">좋은 메뉴만 적으면 반쪽짜리 정보예요. 실제 방문 후기에서 <b>반복해서 나온 아쉬운 점</b>만 골랐어요.</p>
 <p style="text-align:center;margin:6px 0 10px"><img src="https://imej9055-max.github.io/blog/20261216/card_4_warn.png" alt="홍천휴게소 주문 전 주의 5가지" style="max-width:100%;height:auto;border-radius:12px;"></p>
 <p style="margin:0 0 14px">&nbsp;</p>
-<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>① 12시를 넘기면 닭갈비화로구이가 품절돼요.</b><br>여행 성수기와 주말엔 점심 무렵에 마감돼요. 어떤 후기에는 주문한 직후에 품절 안내가 붙었다는 이야기도 있어요. 이 메뉴가 목적이라면 오전에 도착하는 게 안전해요.</p>
-<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>② 주말 점심엔 앉을 자리가 없어요.</b><br>자리 수가 넉넉한 편이 아니라서, 트레이를 들고 서서 기다리는 일이 생겨요. 11시 전이나 1시 반 이후가 훨씬 편해요.</p>
-<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>③ 이른 시간엔 준비가 안 된 메뉴가 있어요.</b><br>황태구이정식이나 새우냉모밀은 준비 전이라 주문이 안 되는 날이 있어요. 첫 끼로는 국밥이나 돈가스 쪽이 안전해요.</p>
-<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>④ 간식도 성수기엔 품절돼요.</b><br>떡볶이·찰옥수수·통감자는 재료가 떨어지면 그날은 안 팔아요. 아이 간식이 목적이라면 먼저 확인하세요.</p>
-<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>⑤ 산골황태3대식당엔 돈가스가 없어요.</b><br>황태 메뉴는 산골황태3대식당, 돈가스는 양식 코너(레스또란떼)로 줄이 나뉘어 있어요. 아이와 갈 땐 이 동선을 기억해 두세요.</p>
+<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>① 12시를 넘기면 닭갈비화로구이가 품절돼요.</b> 여행 성수기와 주말엔 점심 무렵에 마감돼요. 어떤 후기에는 주문한 직후에 품절 안내가 붙었다는 이야기도 있어요. 이 메뉴가 목적이라면 오전에 도착하는 게 안전해요.</p>
+<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>② 주말 점심엔 앉을 자리가 없어요.</b> 자리 수가 넉넉한 편이 아니라서, 트레이를 들고 서서 기다리는 일이 생겨요. 11시 전이나 1시 반 이후가 훨씬 편해요.</p>
+<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>③ 이른 시간엔 준비가 안 된 메뉴가 있어요.</b> 황태구이정식이나 새우냉모밀은 준비 전이라 주문이 안 되는 날이 있어요. 첫 끼로는 국밥이나 돈가스 쪽이 안전해요.</p>
+<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>④ 간식도 성수기엔 품절돼요.</b> 떡볶이·찰옥수수·통감자는 재료가 떨어지면 그날은 안 팔아요. 아이 간식이 목적이라면 먼저 확인하세요.</p>
+<p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><b>⑤ 산골황태3대식당엔 돈가스가 없어요.</b> 황태 메뉴는 산골황태3대식당, 돈가스는 양식 코너(레스또란떼)로 줄이 나뉘어 있어요. 아이와 갈 땐 이 동선을 기억해 두세요.</p>
 <p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px">하나 더. <b>실속우동 5,500원, ex-라면 4,000원</b>은 이름 그대로 '실속' 메뉴예요. 든든한 한 끼를 원한다면 이름에 국밥·정식이 붙은 쪽을 고르세요.</p>
 <h2 data-ke-size="size21" style="font-size:24px;color:#1E4B3B;font-weight:700;margin:44px 0 14px">주문 실전 팁 5</h2>
 <p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px">① 주문은 <b>키오스크</b>에서 해요. 결제하면 번호표가 나오고, 모니터에 번호가 뜨면 직접 픽업하는 방식이에요.</p>
@@ -76,10 +76,10 @@
 <p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px">· 주말 점심은 피하고, <b>11시 전이나 1시 반 이후</b>에 들르세요.</p>
 <p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px">· 카페·간식은 <b>19시 30분</b>에 닫아요. 밤엔 셀프코너만 열려요.</p>
 <hr data-ke-style="style4" style="border:0;border-top:1px solid #E6DDD0;margin:34px 0">
-<p style="font-size:16px;line-height:1.9;color:#6B655C;margin:0 0 22px;"><b>공식 출처</b><br>
-· 한국도로공사 고속도로 공공데이터 포털 — 휴게소 메뉴·편의시설·브랜드매장·주유소 가격 (2026. 12. 16. 확인) <a href="https://data.ex.co.kr/openapi/basicinfo/openApiInfoM?apiId=0502" style="color:#B4552A;">바로 가기</a><br>
-· 한국도로공사 「휴게소 대표 인기 메뉴 16선」 — 산골황태3대식당 황태국밥 (2025. 6.)<br>
-· 이투데이 「고속도로 위 찐맛집 — EX-푸드 5선」 — 홍천 닭갈비 화로구이 (2022. 9. 8.)<br>
-· 가격·운영시간은 매장 사정으로 바뀔 수 있어요. 방문 전 문의 033-436-3000.</p>
+<p data-ke-size="size18" style="font-size:18px;font-size:16px;line-height:1.9;color:#6B655C;margin:0 0 6px"><b>공식 출처</b></p>
+<p data-ke-size="size18" style="font-size:18px;font-size:16px;line-height:1.9;color:#6B655C;margin:0 0 6px">· 한국도로공사 고속도로 공공데이터 포털 — 휴게소 메뉴·편의시설·브랜드매장·주유소 가격 (2026. 12. 16. 확인) <a href="https://data.ex.co.kr/openapi/basicinfo/openApiInfoM?apiId=0502" style="color:#B4552A;">바로 가기</a></p>
+<p data-ke-size="size18" style="font-size:18px;font-size:16px;line-height:1.9;color:#6B655C;margin:0 0 6px">· 한국도로공사 「휴게소 대표 인기 메뉴 16선」 — 산골황태3대식당 황태국밥 (2025. 6.)</p>
+<p data-ke-size="size18" style="font-size:18px;font-size:16px;line-height:1.9;color:#6B655C;margin:0 0 6px">· 이투데이 「고속도로 위 찐맛집 — EX-푸드 5선」 — 홍천 닭갈비 화로구이 (2022. 9. 8.)</p>
+<p data-ke-size="size18" style="font-size:18px;font-size:16px;line-height:1.9;color:#6B655C;margin:0 0 24px">· 가격·운영시간은 매장 사정으로 바뀔 수 있어요. 방문 전 문의 033-436-3000.</p>
 <p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><i>이 글은 2026년 12월 16일 기준 한국도로공사 자료와 실제 방문 후기로 작성했어요. 메뉴와 가격은 매장 사정에 따라 달라질 수 있어요.</i></p>
 <p data-ke-size="size18" style="font-size:18px;line-height:1.95;color:#333;margin:0 0 22px"><span style='color:#8A949A;font-size:15px;'>#홍천휴게소 #홍천휴게소양양방향 #홍천휴게소메뉴 #홍천휴게소가격 #닭갈비화로구이 #산골황태국밥 #서울양양고속도로휴게소 #홍천휴게소맛집 #속초여행휴게소 #휴게소꿀조합</span></p>
